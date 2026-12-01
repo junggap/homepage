@@ -1,0 +1,152 @@
+{
+  "date_key": "2026-12-01",
+  "date_display": "Tue, Dec 01, 2026",
+  "lead_story": {
+    "title": "How Generative Bionics built a humanoid robot in six months",
+    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQRW9HR0FJS1owVWxuZU5DWjhWM3ktdUZ4Z0dlVzVXRkU0eGlTT3RHb29jNEJRcEFMZ2JGT191YmpvSFoxeHJ1N2x4bnkya09lZW5DZGowOXZJNFNIalhaUE03bDJnckl6ZV9UMzJHMEhjRkR4akdVdlptclZjM1Vvd1ptU0VWNkEwZGdPVGNITDBwcUdXY0E?oc=5",
+    "source": "The Robot Report",
+    "date": "Today"
+  },
+  "secondary_stories": [
+    {
+      "title": "Xpeng says its own chip now powers every car it sells — and eyes sales to rival robot, EV makers",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE81bTFVaEc0cG04bkxoUk1VNGZJcXJPZTQ2aE5XRkhjUkd0V0kzenhsM1NXMnRvWXJDSlpHOGc5ZEJ3Z3BydmZfZklzdkstTzVOaFhVVTg2aHFwTjI5VV9lRkNySlRDdDRrbzhXTEJNOGvSAXZBVV95cUxNVU1DQjQtOWIwTXdDSkhGcExmT2FoUjFxY21YZFZIeVlPSGxja2xJeFl2NHVrMU9vWVgyYlo4OUtzdS1fUWNVZ1BicUhpTHdtN3ZyNjBSNUZFUl9sRjBCanFyb0dmRTI1UURaQmc4SUMzMTk4TzNn?oc=5",
+      "source": "CNBC",
+      "date": "Today"
+    },
+    {
+      "title": "The Zacks Analyst Blog Highlights Themes Humanoid Robotics ETF, Global X Robotics and Artificial Intelligence ETF and NVIDIA",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPd0JlWWRTZ2dmT3kwWVlXclRDNlQ2cGZsMXIydWF4MFZjTHQwejFBZWFXamlWbmk0cEdURl83cXhYRWtlM1JQVDJxY0JxMzEtNUFvVlhEcW9YUFhHQTYwX1J0dWQzdUswMUZWMkw1MU9PaDNyRDlHWDZNV3gwVGNFX0s0aXhQUm12aWdKeFBKaE52Tl9fR2Jxc203c3lLOGdWTkE?oc=5",
+      "source": "Yahoo Finance",
+      "date": "Today"
+    },
+    {
+      "title": "Dexory founders say physical AI lags far behind chatbots for lack of robot training data",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTWIwbkVnUnJURmpQUG5jalJPOEVEd3NSWEdVc3RZSEZJcnhiR21PUmFDTDF2SllvcmF1WU1McDRadTR6Nm9JVGl3anotUlotM3JiQVRnLW1GbktrMkVNYWtSWTczX0lYSUV5UmZQRkUzRG5ZN19XOVdLcW5iNTUwbm9OYW9HenVhZEFZMWdGUk9qbmItZDNhRDgycXp4ZUZwclJEUw?oc=5",
+      "source": "Fortune",
+      "date": "Yesterday"
+    },
+    {
+      "title": "Xpeng Says Robots Could Overtake Cars in Profits by Decade’s End",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNSFVES2NNVUNFZ2dzM1Q5ODlHSi1qYW5rYkF0ZnlNbWlGR3p4alB1VDJxR1phVjAzbVBhX19RQk5WUk5aU1EyS3ExYmpjUl83WHF1Q2tnVk5HUVRRU2VKRU43MVNRWHYza3hWN0FNbVlLcHYyUzlYZ08wc1NPYjFmMV9XMl9aRzhZblM3akhrU2d5akRKLW11TkJOOThxbFNlWUlnNDFPZW9hdmQ2Z01NVmZRbU5yUQ?oc=5",
+      "source": "Bloomberg.com",
+      "date": "Yesterday"
+    },
+    {
+      "title": "Samsung's humanoid bet puts sensors in the hands of physical AI",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNNTRXUzV6bTNma0RNNjNWNWN0aU94cDI3NUwwWEhnSVJuaUJWLTlEQXpqTDdfQzZGQ3JKdDI5OXFra283TExBVVVoZXM2b2ZhQWNEVU9nZGt0clRfbnNjRmxxTlBnc2FZR253SjI0bzYxbUVpc2dXSU0wV0ZsUFJQV1YtMVJicm1rRHpmSUQzZnVDYmhwc0cwcXkzNkFVUQ?oc=5",
+      "source": "Fierce Sensors",
+      "date": "Yesterday"
+    },
+    {
+      "title": "UBTECH Introduces Walker S3 as Its New Industrial Humanoid Robot",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOODJ6dkZnejBZTldVLTZxaFdpZ0FpWk81NjNpTU5ZbE0zMWllOFVXUXZLcXRfY0VNQWxocnVvWEZmVHVWNFlVUVJuRGRkb3pmNzJGZ3F2WnlIX2dCZlFLVVFJc1dfckpILUZ6VFQyLVYtWElOZUFDZzh2VTlqVUx4MEdFbHB5aGJleFVYNUxvbw?oc=5",
+      "source": "Unite.AI",
+      "date": "2d ago (Nov 29)"
+    },
+    {
+      "title": "AI helps a robot dog go on a solo hike in the Swiss Alps",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE03OUljSDR5UVNKLURTTXZDbTEtSFFDWHBab3AtZVBmcjFBMVNPSThWVWVjYkZHQng5TTdyelRqRG8yUkxJLVVFQ1NVTGkzRDVWdDc3cXE3TENsVXh0M01OQlVSeUZMenZWX055eU56djY?oc=5",
+      "source": "Tech Xplore",
+      "date": "2d ago (Nov 29)"
+    },
+    {
+      "title": "Physical AI at work: inside our robotics area at electronica 2026",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBhNzV6VEEzc19PaUZuS2wtV2tmSVBub3pfNWw1Z3V3NzZHcDF1Z3hfbWZ3NzVRZGNKYWw0UUJRZGhXMUNIRjVhQURLU3JDeERGNk13aGk5OTdRN05xWEE?oc=5",
+      "source": "STMicroelectronics",
+      "date": "5d ago (Nov 26)"
+    }
+  ],
+  "papers": [
+    {
+      "title": "Shared-Policy Dual-Humanoid Object Carrying via an End-to-End Whole-Body Control Pipeline",
+      "summary": "arXiv:2611.37971v1 Announce Type: new Abstract: Humanoids that manipulate objects in human environments must coordinate locomotion, posture, arm motion and contact; when two humanoids carry one object, their motions a...",
+      "link": "https://arxiv.org/abs/2611.37971",
+      "category": "cs.RO"
+    },
+    {
+      "title": "Watch, Learn, Assist: Unlocking Autonomous Prosthetic Manipulation via Imitation Learning",
+      "summary": "arXiv:2611.37972v1 Announce Type: new Abstract: Object grasping and manipulation with a prosthetic hand remain challenging for individuals with transradial limb loss, particularly when multiple prosthetic degrees of f...",
+      "link": "https://arxiv.org/abs/2611.37972",
+      "category": "cs.RO"
+    },
+    {
+      "title": "Robot Operator: Social Robot Based on Large Language Model and Machine Learning for Real-time Phone Fraud Prevention",
+      "summary": "arXiv:2611.37973v1 Announce Type: new Abstract: In the work, the real-time fraud prevention was considered in the study, and the humanoid robot acts as an operator to answer the VoIP phone call in home scenario. In th...",
+      "link": "https://arxiv.org/abs/2611.37973",
+      "category": "cs.RO"
+    },
+    {
+      "title": "How Many Futures Are Enough? Redundancy-Aware Effective Multimodality for End-to-End Autonomous Driving",
+      "summary": "arXiv:2611.37974v1 Announce Type: new Abstract: Multimodal end-to-end planners can generate multiple plausible trajectories for the same driving scene, yet increasing the number of candidates does not necessarily incr...",
+      "link": "https://arxiv.org/abs/2611.37974",
+      "category": "cs.RO"
+    }
+  ],
+  "companies": {
+    "usa": [
+      {
+        "name": "Figure AI",
+        "robot": "Figure 02 / 03",
+        "update": "Vans Claims Figure AI’s Logo Is ‘Nearly Identical’ to Its Checkerboard Design",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5wSFJxQkdGWmlCUW5nT2t1M3A4VnF0R0R2SXlPQmlDQUVtaVZPUTE4cDNacUpDWDdtWnhDYzNYWXNTOE1BNmhUaW1ydFZacDg5d2pidFgzclJSbDFLOHZKNExURENLb0IwVVE?oc=5",
+        "meta": "https://mikekalil.com/ · Today"
+      },
+      {
+        "name": "Tesla",
+        "robot": "Optimus Gen 2/3",
+        "update": "Elon Musk Says Tesla's AI5 Chips Are Headed for Optimus. That's a Bigger Deal for Shareholders Than It Sounds.",
+        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPUTEzdjdTeGFFS0lKMVFFNXNtRnVLTzZEdjcxUl9aMFUtdlF6b1FBSEtYSWRuVVRNUjV0MFNib0JYNXVwTkY2eEJzVE9qdXppM28yMUU5MGFPQmRHd0dzZVZyVm44S1NtZS05OGJXbjdLNlBSQ1hXMUJrcGZ2V1FfX1l3ZVMwVWhwUXE4MjEwa1JISFU?oc=5",
+        "meta": "Yahoo Finance · Yesterday"
+      },
+      {
+        "name": "Boston Dynamics",
+        "robot": "Electric Atlas",
+        "update": "Robots are next innovations inside GlobalFoundries' fabs",
+        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOOVFUUC1ScE1LX25hM1YtcEVHLTlYQXFZYlkzd0tlc01HY1hKblZlUEJQM01fdTVsVmxsaUU3TjJJQ3loc19uRVdNcmM2SEdHRmtJSWU3eTVfSkZaN2JoYjRSRFFqUW9ISzJJSWU1VXZXcm1ERHM2a3lKeUE3cEU4UGpQSGh5OU82VUFfWmM4ajJCQUt5SXhCUXhpSXE?oc=5",
+        "meta": "Times Union · 2d ago (Nov 29)"
+      }
+    ],
+    "china": [
+      {
+        "name": "Unitree Robotics",
+        "robot": "Unitree G1 / H1",
+        "update": "Unitree Embodied Avatar V3.0 Guardian Turns Human Motion Into Robot Action in Real-Time",
+        "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNcGktWmZJME5nTmh6UENjYk5uQVRXTm1nM1IteUw2cFd0MVR4THk5cmliZGk3Nmp0a2JmUTBIME83bV9pMDE1X0gycWNCeFJpMG5LOFN6LXRiR05HVzQ1RTVTekRfcEFCSENUWXBZQ3dBVTZMUGlaTi1QcWZIUm5qVFpNOXdBeXNJUHhNNExnbEwtVXJUcVhr?oc=5",
+        "meta": "TechEBlog - · Yesterday"
+      },
+      {
+        "name": "UBTECH",
+        "robot": "Walker S1",
+        "update": "UBTECH’s Walker S3 humanoid packs 2,070 tops, 30-second battery swap",
+        "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5JUFJBbUF2bWNMZ2l5MHhZai0ycExXeWtXNHlyd0NnaXpQeTdSZTdxa1JabEtJV1Vjb3g2T256WG95ZVJJMVdFT1VyeHZFSENUYmk0RzdWZzFVQjFUUEFkTFlxbHZ4NVZ5Nmd5b1BDdTZaSHJzczdDN1FUeTg1Zw?oc=5",
+        "meta": "Interesting Engineering · Yesterday"
+      },
+      {
+        "name": "LimX Dynamics",
+        "robot": "CL-1 Biped",
+        "update": "LimX Dynamics Proposes \"Robot Net Value\" Formula: Humanoid Robots That Can't Balance This Ledger Are Just Expensive Showpieces",
+        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1adDUxY29qcHlUT3JNZkxHcS1qT2R4c0otXy1UaGRaOFg1NVNhVUVKYnBOeVFQaXRqSkFkckhuZVlfMTQ5bjZvc2d5c21jZXJ6UEtwRWlRTDhXQmlrOGJkUlBGX2I4TmhRdEtJRUVkY2pHTndOSkE?oc=5",
+        "meta": "BigGo Finance · Today"
+      }
+    ],
+    "europe": [
+      {
+        "name": "The Humanoid Co. (EU)",
+        "robot": "HMND 01 Alpha",
+        "update": "Humanoid Mobility Battle: Bipedal vs Wheeled Designs",
+        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNY2FvS1Jmc1dsYU1BSlBGdGozRERnTHJkOTA0N25fbHFzWTh6VzhtUTlWMEs3VmFsaHg3aDZIT1laOWRhR2pieE5FTU5pbHZHV01VYk9mUC1KbTlUUEdoRm1qLTZWUUdnS1RFbFZMOVlfM19PWFJKdGI5ak5XbF8yc1VTbFNEVzVu?oc=5",
+        "meta": "조선일보 · 4d ago (Nov 27)"
+      }
+    ],
+    "korea": [
+      {
+        "name": "WIRobotics",
+        "robot": "ALLEX Humanoid",
+        "update": "WIRobotics to Debut Next-Generation WIM EX Wearable Robot at CES 2027",
+        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNUzJPNHBkajluazRydHBmcGdkQkk4VzRHbU5CbTJOWENsS1NldGt5Uk16WFQ2bW1QVnBDcVhMby0zdzVvNkJTWkZHdDJoVkdEeWlJVlZGQUFhSF9XVXU3NXk5R04tWkMtU2ZYdmVWSGJ0ME1hZVhpUkFmMXZ6aVBpQw?oc=5",
+        "meta": "스포츠조선 · Today"
+      }
+    ]
+  }
+}
