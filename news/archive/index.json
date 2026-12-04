@@ -2,67 +2,77 @@
   {
     "date_key": "2026-12-04",
     "date_display": "Fri, Dec 04, 2026",
-    "items_count": 22,
+    "items_count": 24,
     "items": [
       {
-        "title": "China seeks to regulate relationships between humans and robots",
+        "title": "Humanoid AI robot draws crowds as it strides down New York's Fifth Avenue",
         "type": "Lead",
+        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB0QzZkT0NtVXhtd3ByMWRfU0g2czdUY3N1Z2Z4MkpyWUQtektJLVdPSjRIaHBtaGVOMGtuWnFxSEhhNFFWYVZMVl9DYkFHNHdtU2tBZ0pGblQ?oc=5"
+      },
+      {
+        "title": "US$89,000 humanoid AI robot hits the streets of New York",
+        "type": "Industry",
+        "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE93U0VvekJhdVZCbTFlQVVUNkxmaGJibHdEU3BvdXYxYXF0SU85RF84NUtvS2VwbGtKSGswV1dVQk5rcUNjUE80Wng1akt6S3pWNW9ScTExOTFxWFUxWWw4bVlaaHNYcTUzS3RrN2lZQ2RvTjhPM25pZU1OZ3A?oc=5"
+      },
+      {
+        "title": "Asylon Wins Multi-Million Dollar Air Force Contract to Bring Agility's Humanoid Robot to Aircraft Inspections",
+        "type": "Industry",
+        "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQZVJ4MVlGc3NvbkFsY19DdC1OcUlwRlVJTkN0MEM4OHFwLTVsa21LazFuQmRqOGc5VmNuWm5hbkZWdGI0d21LQnVVNXlPQkZqcEpYbEhxeVREWXhxNXBtMU1BU2VYN1VMY1NxbUtUVUFibk5vdldTNHlHZnMxSmkxZmUybVhPZnE5TllNc3M0UXlORk1NNl9pMHNQWHE1OENsc01CTmhrclk4N2lrem1zSF9ZYnQ3RXdFU0stR01OR1F2bXF6Y3dVMDRWNE1jcy00enlWajE5M0hocHZVMkQ0?oc=5"
+      },
+      {
+        "title": "Humanoid AI Robot Seeks To Win Over Skeptical New Yorkers",
+        "type": "Industry",
+        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxORmI0M3dGbXQ5TTg1b240T0FmRDZyeDdvZmZxX3RndXpaS0Y4ZmVYZ21lODJpazlUTlN6ZVBsNDVpVFhKUzhldk1hZ05yT0R4dDI3cEgxMzg2SThsZk8yNTRRTndHR0QybVBFM2J1TF9fVDV3QkMydVZiWkQ1d2FVaGtXTHYyNFhhLVdRVXA3UEEyb2QyWUJ2V3NzOA?oc=5"
+      },
+      {
+        "title": "China seeks to regulate relationships between humans and robots",
+        "type": "Industry",
         "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE92Yk1tdlJXTF84Wmw4MGw3bjZobEdFYnZXZUVINDJPajNGYnVTenlyUTFoVnZyZ3gzY1hGeS1RMFV3dktkOGVOaGdqZHNwQVBJc3I4VldMQXktUVU?oc=5"
       },
       {
-        "title": "China Imposes Export Controls on Humanoid and Other Robots, Components and Software",
+        "title": "Agility’s Digit Humanoid Robot Joins US Air Force To Inspect Aircraft",
         "type": "Industry",
-        "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOVmxvZHdWVnNidjdDbTZnZ3gxRG9NcUllMzRSRVFYZmtWRk9TcVlTOF9wdHNVTFJYajJKN0w4LThKZ252TjNzX2dMMjh5VmRJYTFuT2p2d09vWnVDQ1pLbm1KdEpyUV9DcS1CbjNLTTlzTmRIVW41SkxraW90NlJodTV4RnVsU2VkSVNWZVY2bHdHMElsb2RLMk9pWXV1R2xIcUpfajZvMkE4am4tVEZXNDRLYTg3UjVkal9PTQ?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQcl9WNnJFc0ZydVJPamttRVoxM2dPTXV3X0YyQUJJYTBjZXk5c0Y1Zy1YLU9GaU1vWVdxUnhCSDFfVlZJS0J0cE5CczlNOUp0OWJhT3JTMDJ0aUd2bEhLdTNlVEZmeUdNbFQxRld1SDlMVldFeHFCVnF4RDdrc3lqeU9pRl9xZXF4VUpyV0x2OXdINkwzbnVkb19JMWlud1U0R0FnQzdmOXdJVkFVbDhtUDVBNUVlbjQ2cWp3QkFCTEY?oc=5"
       },
       {
-        "title": "DeepSeek and MiniMax Post Embodied AI Jobs on Same Day as Major Model Developers Pivot Toward Robotics",
+        "title": "A Future of Robot Elves: Embodied AI for the Holidays",
         "type": "Industry",
-        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5HU3JMdW5oUFVMMjYxTnlGQ3BhelVEUUJ6T3Z6SXozRTBRUUlZWUU5bUZ0S3oyZExORU1XZU1acjlPMFUyUDRTb3VWdDRSakwtNEZ4Z2pXT2s2eWZrOFBTQnhWcDdMNVpXSUZaXzQyemo2NHAwTWc?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQalNQcGF0R3ZhaE9UcHFRLUYtWkljdlJfX3pkdjhJc0p6Z2RTNG1hTWRibFlldjV3c0ZDU2ctb1hpX2x5MlJFRS0tWkM3TlhjWV94YnlwTGJ4UHl0MG5HMFVuTmNUU0pnX3loMmdOUFp4UkJZOWcyMDRmdV9sXzlXSFM0cHBTQUZIVlNfWXBuVmxUUUQycVpxMmh3?oc=5"
       },
       {
-        "title": "Xpeng says its own chip now powers every car it sells — and eyes sales to rival robot, EV makers",
+        "title": "Xpeng unveiled a humanoid robot and plans to mass-produce and sell it in 2027",
         "type": "Industry",
-        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE81bTFVaEc0cG04bkxoUk1VNGZJcXJPZTQ2aE5XRkhjUkd0V0kzenhsM1NXMnRvWXJDSlpHOGc5ZEJ3Z3BydmZfZklzdkstTzVOaFhVVTg2aHFwTjI5VV9lRkNySlRDdDRrbzhXTEJNOGvSAXZBVV95cUxNVU1DQjQtOWIwTXdDSkhGcExmT2FoUjFxY21YZFZIeVlPSGxja2xJeFl2NHVrMU9vWVgyYlo4OUtzdS1fUWNVZ1BicUhpTHdtN3ZyNjBSNUZFUl9sRjBCanFyb0dmRTI1UURaQmc4SUMzMTk4TzNn?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9DV3VsVG5HYmJzS2lRUXN5WlE0OWdBUXRGVVlPNEpSa2lXN1BhcVUzYTdZLWZXU1hoMXZudU1BMzBheWk4WlRMQUtqUnlNd19nOHpjSER6M3BnYVpKMkxvUTFZTlk2blRHOHRhYlpGNW13TmRnSUZPZA?oc=5"
       },
       {
-        "title": "Siemens Advances Physical AI Trials For Supply Chain Flow",
+        "title": "Humanoid Robot Market to Reach USD 8.78 Billion by 2035 as",
         "type": "Industry",
-        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPNVZEamZKN21lSGh4Nk5tR1E1MjhNNkNRTlFXUmVoTGZJZ0NSajBfM3ppNmpxcm5MLUdDdndyQU56VUxJUVB2Ym9uX0RqN25MekpVcWE2b1JOcVo2Z25KSVJQbExWYVRyMy1qMDd4QjVEVlR6akNabDVzVjhNVHVYNk13RHNZa2p5Y2NKZXdJZDRLelhVMlVEZEYwUUQ1T1ZwLXNyRDYwVGNMd0dKRFRab3BNeXB3UUU?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMi1wJBVV95cUxPRlpOSGFsOXhuSmpjclhGRDNUWHBBLU9sd2d2VURDdXJvcDJpNEk3dy1ZSllBNmZSUHljdlZKUVRzcGJNVlpUaVdHQm9PcW1ZWVpnVGt2TzhPLW1icjRTWDN3RlBZUEVlUGxMc3ZFTG50UXVxUHpRRXd4ZXZod0FaWVBpSF9pNDhldXlvRE4yZ256Y2lOWFMtYk8wSXpwam5McGxXdllKSGJYWTdGQmloOEZpX1ExZlRlbFpMeWQzbkNQdGtxaVQyZlF0bV95TjVaMFNSSkdudFpHdDdubEVYWXZnTXh5OEQ2VzRGZmZHZ1hGeWp4NEluLUVJdFhobHgwZERBNENEcjRtVUhBbTMyNUV3Z183WUZfNWVIZl9JeHZBVUhNV0syZGhhT2N1aGFWczBza0U5T2ZLSFk5MmR3VTNaSEVWYTNsWHpSRkQ1M2lXdkFaZmFj?oc=5"
       },
       {
-        "title": "Robot Makers Find Their Next Payday in Their Own Software",
-        "type": "Industry",
-        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOQnhsWUtEWFQyRVp0Q0JGNlhaVlgyTU9BanMwLV9PSHpSZVhtbHBwVXpPNkI5UmJvN0xZak9mNWxVLV9iNExFUVowOVJucnFabkVpQmVvQ29mWFRYMXR4QU1qaFFEbWlJZWdVc0pJLUY1bU9seUFyWVREZUUzNEFIRHVwX01QajZWdGVwWE1tbkxDMkJWWjZNSV9jaXhOdkVvM3ZiVTdiTGxaU042Yk5xa1MyN3hXdw?oc=5"
-      },
-      {
-        "title": "Galbot Brings Embodied AI Robots to Table Tennis World Cup",
-        "type": "Industry",
-        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQazh3R1VZZG82SlVxRXpkeXBFeEg5UG4wZng0WjVPcXU0SXZ2VjJpTEJ0RVVoNy1iaVczaVF2N1dfR2kwSjJhend5TzFMQ2FiUjFoaXF5bHUtdk9sWWVjNktteWlqeUhBT1BXeHoxV1ViSDJJT0g4QkdEdG5FTkpJcVFYRWVXeU0?oc=5"
-      },
-      {
-        "title": "FF EAI Robotics Ecosystem Inc.",
-        "type": "Industry",
-        "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNSFhmaXV2bHZGREs1Smk1cVp5VmpRNXJOVkJEdTZkeGVPVUl5OWJRcHVWdElaUV9GTFV3V0lkX0hqRTJha0hLOEoxM3VoN2FHbWNXSzdZZkJySjU0Q2NYUjNFMUM0Y2ZjN2JaZkladXJkc0J3MDAtdjVNam05bkMwNWJKRTlkc0xCVmxDVV9GMFNoaXBEaDhkeHdTZEVvOGVZWm40cFN2czJWVVQzV0dSQ3NVNnJiakRpS1doRm0tdVA3NUVNbWw4OGpjX3F2Y2xNQUpqck8yWmRFVmpUME9WNl9ZakQ?oc=5"
-      },
-      {
-        "title": "How would you like intelligence in your robots? Interdisciplinary perspectives on intelligent machines - Proceedings",
+        "title": "InSync: Aligning System 1 and System 2 in Agentic Robotics via Reinforcement Learning",
         "type": "Paper",
-        "link": "https://arxiv.org/abs/2612.02469"
+        "link": "https://arxiv.org/abs/2612.04415"
       },
       {
-        "title": "LeBox: A Self-Resetting, Self-Scoring Task Board for Low-Cost Real-World Evaluation of Robot Manipulation Policies",
+        "title": "ConVeRT: Verifying Offline VLM Constraints for Weather-Aware Driving Policy Fine-Tuning",
         "type": "Paper",
-        "link": "https://arxiv.org/abs/2612.02474"
+        "link": "https://arxiv.org/abs/2612.04460"
       },
       {
-        "title": "SageVLA-D0: A Dual-System Framework for High-Frequency Interaction-Aware Dexterous Manipulation",
+        "title": "CASC: Cross-Attention Safety Critic for Failure Prediction and Mitigation",
         "type": "Paper",
-        "link": "https://arxiv.org/abs/2612.02556"
+        "link": "https://arxiv.org/abs/2612.04466"
       },
       {
-        "title": "Neso: Unlocking Robot-Use Capability in LLMs Efficiently via Reinforcement Learning",
+        "title": "OrganizeIt: Compiling Generated Images into Tidy Tabletop Arrangements",
         "type": "Paper",
-        "link": "https://arxiv.org/abs/2612.02557"
+        "link": "https://arxiv.org/abs/2612.04581"
+      },
+      {
+        "title": "Figure AI: Top 15 Physical AI Companies Transforming the Robotics Industry",
+        "type": "Company",
+        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPMDBrSXFtMENqUzFyakJxY2RXVkwtTFVTU0ZZRXJycTF5akt4dXZTd2F3bm43d2hNcGhXZy1COGd1aGV4bHozMzBZUWR3YVFBZ3Vza0hRajFOREtId1BZSktxZ2ZvOXh2a0R3aE9SWERnWHM4UVY0cEo1d2M1VmxKa2RLdkU?oc=5"
       },
       {
         "title": "Tesla: Elon Musk Says Tesla Will ‘Probably Rent’ Optimus Robots 5x More Productive Than Humans Since They Never Take Vacations, Bathroom Breaks, or Eat",
@@ -70,14 +80,14 @@
         "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPTDJjWWp0UnBKd2JJZG5uV3YtcEVrY0QtUnRiQ3NyTTVodU1NRm9fSkVtTzczMGlqX2prUFc2OGd5MDI3NHRNYmNOSnk1UlRZVVNSdmxFYU5lb1gtVGlYU2k3bTM0QTE0TXVUWDY4bjFfX3RZYkVnbkRxVVZxcFRaY2J4cHp0NzlqUE56QzJGTDgxS0xzSTJXbQ?oc=5"
       },
       {
-        "title": "Agility Robotics: Agility Robotics has a workhorse humanoid robot coming to the market (AGLT:NASDAQ)",
+        "title": "Boston Dynamics: Top 10 robotics stories of November 2026",
         "type": "Company",
-        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOcG5HVkpMVkU0TGluNnR1bWdPYnYtTmhOaVlMRVlIWEZmWm1rXy1pa1RoX2tod1F6bkxNV3VvNDNELXRvdWI0RVI4ZWNTb20zNHVqV3RWU2xid1RhZGpkMTRiajkwRVRJRjlhanhqUE9Ea0xVa2RMVlFnQ1dvV3BiRENWRndkWVFTU1ZFS3ZmNEhTdG9FdXJ4TUFyMzZJNXhIc2sxWUxjVlgzUQ?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBQMy1SYW5ITHUybEhJYlI0TVUtQkJVeG54NXVoM011dFc3RmZObnVFWGoxOFlMb2JISUJacWdEOXphVE1rckR3c0dUSGVsOG1qMXdEeENDWTE4YWZORFFIQVZneXo3TktZbkE4RjJsSFoxS3ZEdThsMzBwQ1M?oc=5"
       },
       {
-        "title": "Skild AI: \"World models may work, WAMs don't\"? Silicon Valley on the next step for robotics | Silicon Valley 101 Annual Offline Conference｜硅谷101",
+        "title": "Agility Robotics: Agility’s Digit Humanoid Robot Joins US Air Force To Inspect Aircraft",
         "type": "Company",
-        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE55akhTR3BHZzJpVVlza0pZXy1QZEMwYkd3VEpFMkY2TmhIeHdNRl9vLWtGTTlraXpXVHY4aFBHNzE2WGs3ckJCVnF4Ny1wTlZuOTBSVmMwRXBBbURRT1kw?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQcl9WNnJFc0ZydVJPamttRVoxM2dPTXV3X0YyQUJJYTBjZXk5c0Y1Zy1YLU9GaU1vWVdxUnhCSDFfVlZJS0J0cE5CczlNOUp0OWJhT3JTMDJ0aUd2bEhLdTNlVEZmeUdNbFQxRld1SDlMVldFeHFCVnF4RDdrc3lqeU9pRl9xZXF4VUpyV0x2OXdINkwzbnVkb19JMWlud1U0R0FnQzdmOXdJVkFVbDhtUDVBNUVlbjQ2cWp3QkFCTEY?oc=5"
       },
       {
         "title": "UBTECH: UBTECH’s Walker S3 Robot Promises 8-Hour Shifts, 30-Second Swaps",
@@ -85,14 +95,14 @@
         "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE15N3dhLXNVYUdmNUtlbnlPYjgtbHZRYzhEUUdZTDl6eVM5SmRQUTRtM2wxMzNZS0FSLWo0X3hYb1RUdTdBTENmbWhOLWtHVDVkU0NxNlVpZGJPSTI3bnp3YXlsMjlpRi1Zdlp6MUNXTEs2eEhmU3c?oc=5"
       },
       {
-        "title": "LimX Dynamics: LimX Dynamics' Zhang Wei: For Humanoid Robots to Land, They Must First Learn to 'Not Cause Chaos'",
+        "title": "LimX Dynamics: LimX Dynamics' Zhang Wei: None of Today's Market Humanoid Robots Are the Future Large-Scale Applied Commercial Humanoid Robots",
         "type": "Company",
-        "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNcGdtaW4tX0MtaVR0b001N3BFbHQzVElIODF4X1puNWpBMWdrU2swUEFwcHI2RzFrTUNLYWJoT3BpVGpFNVpxN2RqQjdfLXpaTlFpVFczaDgyeUpsZ2otMThQN09mNjY1YUtOZ3RCWk55NW5Ka1JpMDhCUzZKcFctTTNaOU5lZDBfT1lyQnhqYjFYd0YwT2ZleVpMaHA4bHhGVUJxbmR5VFdnaFllakV0ZXRvUXBNNlVnQnY3bVZLQmU3OEtUeFdQY0NOMzJzcEZUNmhMNVV0MTN1eC1vVmtmOE1WSmxwcThmVnc?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE41ZjNUbkhhTTd0UXFGNFh6dEVyaUdnUldMT3ZPd21hYVpJazZLOTFaR2J6TW5KWXNoWUVoLXEzTTJnYk5ZdVlLMDJ1V21rXzNGckM4?oc=5"
       },
       {
-        "title": "Galbot Robotics: Galbot Brings Embodied AI Robots to Table Tennis World Cup",
+        "title": "Galbot Robotics: Galbot Unveils Dexterous Manipulation Technology With 98% Pen-Spinning Success Rate",
         "type": "Company",
-        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQazh3R1VZZG82SlVxRXpkeXBFeEg5UG4wZng0WjVPcXU0SXZ2VjJpTEJ0RVVoNy1iaVczaVF2N1dfR2kwSjJhend5TzFMQ2FiUjFoaXF5bHUtdk9sWWVjNktteWlqeUhBT1BXeHoxV1ViSDJJT0g4QkdEdG5FTkpJcVFYRWVXeU0?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxObFRDZHJfTVN6cGJuYkZKbEVTNGphaS1pcFhpdEtqYVp2ZWwwTGI1cjlhdjU1MjVsYnI5OGZQaEZKX0didHkxRnN2UlJSRzRHbEM2RjRCSE9RODNUU3JGM3pEdzBqaTNsNEw5OWlLZEFCalVNOWNtNk1jb2pQSkZFdE5IdkFYeW50VDFEMzl0N19WR2FhYm9QSHAxWS1jQjlpU2dlY3dZaGFSZDdFNFVTMWlHb1BSR1M5RElYMGZSanhFZjBRUTJuY2IwTnU2aXppb2pxeUwtOUtmNTZU?oc=5"
       },
       {
         "title": "PAL Robotics (Spain): Humanoid Robot Growth to 2033: 34.62% CAGR and 14 Company Profiles",
@@ -100,9 +110,9 @@
         "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1vV0ktNmVKcDUwZXV4UXY4THNMX2dSMHU2Sk14Tlg3eVlPX2ZPeWgxdEE1ZEdtX3hSWmgzN3R3YThFWC1OMWtwM2Y0TnFmV2IwWk5HQXB5UXU1VlpWd3p3dVJzQTZDaFRiU1l6Yk91cUljMm92ZnZz?oc=5"
       },
       {
-        "title": "The Humanoid Co. (EU): PIA Tests China-Built Humanoid Robot at Siemens Plant: Six-Minute Cycle, No Reliability Data",
+        "title": "The Humanoid Co. (EU): PIA Automation and Siemens test humanoid robot on live production line",
         "type": "Company",
-        "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOejM1MGtqT3E2YjlkVU0tUHA4YTl1TGxYSFV1blF5N25sWkhZcWlVT2V0S0diVVVfMFc0X01sQTFIRWNOSVNkZm81N1NlZ2VZTWhlVWFDdnNMbmE0RDRNRW9kcm5qYWpYZERGdmN2dDRZeHRGaTgzUkRTWS1oeGtDMUhReTlXT1pJb2lndWV4X003X1QtZ0h5Q3FiWE9Da190ZHgxaDNSd2l1c0NBekFqYU9Jdk1nV2hVNGVFd2R2LVhMWTRzWkRIbXVMSkNkMWJJY1YwekY0aUZ6UQ?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOa0Y0UFhMZ29WSUZ0NzI1bWZySVpWOU5UdUNKb1NYWTNxT3BuZExYeVBCQkd4SnJIQzRIWFFQaHpNU3BLNEFnem9pYm1KTXlBS0daQnV6Tk9rcnI2eUczZnZnTlFoTFdOVHNhcF9hYXNISExrUGV5THV4TlZiRDRkQjlXaDBCSWxJLVNRVDd3cnNsdnROZi1RdGxrSlVBSFFyNDV0blI5X0NGUU8tVVItQnNFRjUtYlFibTRnT1Z3QjBidWFlRXc?oc=5"
       },
       {
         "title": "Rainbow Robotics: [Editorial] Humanoid Race Must Not Become a Party for Big Companies Alone",
