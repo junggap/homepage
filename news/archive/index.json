@@ -1,5 +1,87 @@
 [
   {
+    "date_key": "2026-12-12",
+    "date_display": "Sat, Dec 12, 2026",
+    "items_count": 15,
+    "items": [
+      {
+        "title": "Robot hired to clean business reporter’s house makes it ‘messier’",
+        "type": "Lead",
+        "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE44NXdGeVdEWk4tUGw2VDNabExLbjZzZExwVGtrS2JYa0VSLWxTQVpEeVJJS2VrTURxd1MyLWtnb0o1Zy1ucnFSX2dwbHAtN3ZsUVNXeTBxdEZFQUtha0l2THBRTnRHcWVQUGNWdjc5YlF5a29nYTRoNtIBfkFVX3lxTE50LURreUM0b1lxSm9pLUJGTl9Ubkg3QkpWZm5icHZFRE5kX1lXTVRXSHNJblVFYkhWeXkwRlY3al9wcFZaVExHRlRmc1psUmtfVjdTMXhCRXVtOWFuYTh0VncwajdCdEllcnhNRjhmejkyRTRGZUJUVENyMjhCUQ?oc=5"
+      },
+      {
+        "title": "Gartner: Enterprise Robot Market to Hit approximately $53.6 Billion Next Year as Labor Shortages Drive Growth",
+        "type": "Industry",
+        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5WMDF3dFdzajdPY2NETmdZZEc2NUI5aEI2S3BYSUpUM3BYMDc0ekhkNEZXbU9ac2ZHTjdJMGlUMlBsZVBpdmM4eGhuUk5IbC1RWkdWTU9LTURHNXU5RzhqY0Z4Z0VUZGdMbzVTY3NtQk1RM190OHc?oc=5"
+      },
+      {
+        "title": "Hyundai Mobis shares jump 9% on Physical AI expectations",
+        "type": "Industry",
+        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBJNkJfYmVsYm5sZlFxS2c5NmhLdEh6V2VMdWUwZ1V6OEttOWthR1NLWWFITld0Sml6d2pIcmVTVkNINFJQMXBrblE0T2tQRjBQWDc1amtyZGZnazFLaG45SmRR?oc=5"
+      },
+      {
+        "title": "Beijing Moves to Bar Humanoid Robots From Stealing Hearts",
+        "type": "Industry",
+        "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNNThLekZVN19DSW5yT2JSM1BnVl85Y3dQTHA3LXpXYUVrTGNCaDd5OU1RdmpyWXhFRWRteUN0Uzd6NWRZUDl4Rmd3VlFVQ2lPTTRGeUxMY3RwT3VkYTl5b0RzdzZ0c0piUlNzSXZVcTFUZUtyTlZPRXVUZWpkLWo1OGEzdlZoTVJyMDQwU2RKZWNxNDhobWhuVVR3SW1MMEEzSnh3SHYzckJSU1Q4akhXQlFMNXRJdjEzU2s4VEttQXJKckFFQ1Jr?oc=5"
+      },
+      {
+        "title": "From robo-hands to AI drones: 2026 was the year of the future",
+        "type": "Industry",
+        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPa2VrZEFmRXVyOWxxVmduZmhId1cyTkJSM0x1emJVWk9nX2J6MDdJczJTY1JZM1lCdHQ5VUkwaDJGTVRpNXhYdEEtbDNza1RjM3lmQnFUOEJycjZkc1dVaks2TXpmTWJGTFJ1VUlpeG52ZVZmdm8xeE9mSXdlelpFTVVNcjcxeGlEcTZOOGprRElCOC1nSGdycA?oc=5"
+      },
+      {
+        "title": "Pentagon sounds alarm after China flaunts robot soldiers and AI-powered weapons",
+        "type": "Industry",
+        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNWGhoeU9KN1lxTlliWVdHSlpWOFN1Slk5d0dNbWhwWnRkLTBqcWh0TWFxVmRYN0V3VUROWmNkOWU5MkVMQWhwR2UyX3F5clpzV1lsWU91NmZzZXVPaDh5QkVTZHNldVg5dU1sbFdHLXJqRTBHeUVGTUJIbmM4VVhVU2x5YlZNWm01cWlodGNncUVYUjRzcDMyZDdZWVhIUjRNSW5rWGtRVEN4Wl9U?oc=5"
+      },
+      {
+        "title": "Humanoid robot soldier wows China air show, but combat use may be years away",
+        "type": "Industry",
+        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNRnNleXp6SnNDUXhqQmVMaHVkMG00TjJwb2JtXzJ6YzRNTDJoakFNMlFnVDVCNmg2TElrU2doSDdEYjE3LTNXdW0tdU1CWUxvUWxGcGR3X19tcjRfN3B1RVQxX3FaNURPaXpxZHRMMEs5S3VZY1RKRzBYMWhzVzNpWGczenNYYTZEbHg2WDFLWHB6bmZvZ2VyeGYwQkRpWUVLZExtUGgzeHh4c0lxZ2x2amVpRnQ2SW5hLWdJ?oc=5"
+      },
+      {
+        "title": "Galbot's Wang He sets 2028 for embodied AI's ChatGPT moment and shows a new humanoid",
+        "type": "Industry",
+        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQWnFsYXIwa3FsejhxQVE5REtNd2tNQXh4VWVMTEVOOG9adU5WNkR0VE0zY2E3bjVTUU0tOFQ3WmZ2MU5CcEpST0lERUhzUVBVc19nMmwwaUV6d1lYYm1oTVJGeVNwLW1lQnEtWVpfZU5SUWZWM1BKMUI1T1JaTnNEVGdIMXF3T0xMZTYyS0JLZUtiNldiakRDYjN5V1pES1l0ZlViaDJTMEd4X1dDcngw?oc=5"
+      },
+      {
+        "title": "Noble Machines Introduces Latest Moby Humanoid Robot, Secures New Investment",
+        "type": "Industry",
+        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOeUJXQm4xZGVXdVczSTk3OXBpNnJXWFA1SmwxTm5DQmVsTW0ycTJSZnFBckx4bEZMV0tlLWNrNm9zcy1iNmt1UUZLXzdFTzZuX2RIMjNlWWRkOGdJN3ZfZmdoLU10ekNlN2ItTjBFdlFHa3VKcVZiZ3VndC1TNXN2cG9lZjRKYm9fLVdMb2NnbElVaWtURDFfYmtwX1lVU29HLVhka3NfYnYyazN4LVEzUGs2dw?oc=5"
+      },
+      {
+        "title": "Figure AI: Figure 03 Humanoid Robots Walk the Las Vegas Grand Prix Track and Pit Lane",
+        "type": "Company",
+        "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9JMVpabkFIVjlTbDZ4WTFlWmh4aDVnZHFsQWFMNzh3SHI2ZnR0RXVsLWlCT1ZVNzdjZDdZZzZNMzFuNkt2WU9Xd2ZmbnVTdllUdTV0U0RFMTJaVmctdUNIVE5MeHIyQmUxTWY3WTBWWWEzY1JqRWdrS2FObXM?oc=5"
+      },
+      {
+        "title": "Tesla: Elon Musk Predicts Humanoid Robots Will Probably Account For 80% Of Tesla’s Long-Term Revenue. Asked When Friends Can Have One, He Said “Probably In About A Year”",
+        "type": "Company",
+        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOS0FLWG0wX2RUeG9udUxiVHFzYjJZQ3dHTDNnSlJDREV6MHQ5ZUx1UFQ0SWQ1bmpfeHhfSEZpQU9tMHpsTzRYYnZlMUhQMjA4OGlTRFhCNVFtcGt0YUFkZGEtX29FeU5sMmJXTU5lTDV1TWxHUEFzUFdSSXVfaVVfQ2taY3F3dVl2YWh5dGdSWHZfOTN0cXk5U0RCZw?oc=5"
+      },
+      {
+        "title": "Agility Robotics: Agility Robotics gains 14% as recent upswing continues (AGLT:NASDAQ)",
+        "type": "Company",
+        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPV1IyTi1wbWFldXl3TkJ1VTgxWnYwN0FscE8wdXM4M2pWZmI1emFleVBBdDhieVNJbVhEcWpWQllUYVhPZ1dKdXRmcElhS1VFUVFTX1JqMUpwaGxKNFFuTTdVVEx3bWdweUI0TjdYTVA0bFZUMkI0ZnJZdFp0cGtGYmFXU2FlcDEwSzB4Zzd3bmRoLUV5RWc?oc=5"
+      },
+      {
+        "title": "Galbot Robotics: Video: Six Galbot humanoids dance in sync on stage with robot DJ at an event in China",
+        "type": "Company",
+        "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNdEJUckw4MXB4clJqalhjcjczMEtMYU1UNGRGT3g3cTdLQ29XZGRXMXV3WFRlZk1EcVVqOXlJTDRqZldSOTU0a2tMZXIyT1J2MklHaWRfc1A3ZVhQYi11cEVmRjRSanJGSXBEZHE2ZHVIS2MtZ09VQnhLRDBVcUFKZG5RQWczX3lMMk9Z?oc=5"
+      },
+      {
+        "title": "PAL Robotics (Spain): Kangaroo, the Bipedal Robot, Leaves the Lab for the Beach",
+        "type": "Company",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5WUnNMamVsX291a3B4LXVydlVtdnU3V2lXVk83elVONDJQLTcwV0pwWlZ3OWpocWNKSW96NUthenFwRDlCRDJSX2twaEdYbGd3OWNNdjR1NWJXVHFWUm5QRWpnZGo1RGsyWk05Tw?oc=5"
+      },
+      {
+        "title": "The Humanoid Co. (EU): Humanoid CEO outlines predictions for humanoid robotics in 2027",
+        "type": "Company",
+        "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOcVctSHNTbkVZYk5GTDczOXh1UExHMG4taFNSLWxIMWZBY3ZWX1lfY19leTNTcU1yRUVKYnZoRkJYWmpoWW1ydUJMbmxoeHVzOHhtd1FUWjF6WVY1MTZoOGN3Mjl0TlJGaWxvN1FMM0xQT3BMVThXSVR6allOWWdXTGwzdmw4cWZXNXB5SklpbkdsSnBncGpCQlFfS3dCZ1lFRkVEY3JaMG5rdDQ5UDdfcGVsYmxwRklNbG96UnI0SmhzYVk?oc=5"
+      }
+    ]
+  },
+  {
     "date_key": "2026-12-11",
     "date_display": "Fri, Dec 11, 2026",
     "items_count": 17,
