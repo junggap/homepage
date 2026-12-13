@@ -1,0 +1,106 @@
+{
+  "date_key": "2026-12-13",
+  "date_display": "Sun, Dec 13, 2026",
+  "lead_story": {
+    "title": "Embodied AI as the Next Major Evolution of Artificial Intelligence",
+    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQVllYV0ozQzRRdlFXdjdWYmJIX2xfWjZZbmNXR3dTQU9FWHQ3TndzRHBxUEhIMFR0TTR4R0NwVUxKX2phWFFxZUU1YWY5dk1SU01DUWNmN3NtNFZ5ZmV3ckRsQ3NsLWI0aWwtTkdzUkNHekJycWFFb0gwU2tNdlBKcGo1ZXZpWWRJeTJKM1VTVERBZnpSQUhVeWRSTURzOFFaVEplRHU3NEh3TDF1TnpWcW9DM2tMbDRyRXhibWhR?oc=5",
+    "source": "Robotics Tomorrow",
+    "date": "Today"
+  },
+  "secondary_stories": [
+    {
+      "title": "The AI Elite Are Preparing for Eternal Life, While Writing Off Yours",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNeHhLaVZJRWZId3NsUnJOSC1yWEZ6eWJtZnRtVU42VFdFX0tuUW5LNlhPR1F3cklRenEtRm1qVHRYM2ZaLVhWdWs4blpRRWVoMDFvR2I0WkotUHdYMEJCX2JEVVpSa0lFNS0xZk43LWFqeXdBSkZUU0F5U0xUc2ZLdWxlcHNvOFJZeDFYYjhXSGNMOU1uYWN3VlJFVFV3MWV1?oc=5",
+      "source": "Mother Jones",
+      "date": "Today"
+    },
+    {
+      "title": "From robo-hands to AI drones: 2026 was the year of the future",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPa2VrZEFmRXVyOWxxVmduZmhId1cyTkJSM0x1emJVWk9nX2J6MDdJczJTY1JZM1lCdHQ5VUkwaDJGTVRpNXhYdEEtbDNza1RjM3lmQnFUOEJycjZkc1dVaks2TXpmTWJGTFJ1VUlpeG52ZVZmdm8xeE9mSXdlelpFTVVNcjcxeGlEcTZOOGprRElCOC1nSGdycA?oc=5",
+      "source": "DW.com",
+      "date": "Yesterday"
+    },
+    {
+      "title": "America Could Still Lose a Race It's Winning",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE40bjRqbUoyVFdmSjVta0o4WnhoRXNZbmhsZzFiaU1IMUNfMmR2aWVidWUwMk1MbHZOSmg2MVNlcm1yY2x2OHV1XzlaYU9RUFRlZ0wtckNIdG0zNkNpR09tdHUySGs5NGl0ZF92Zm1FMnplZTJsTmNTRkFn?oc=5",
+      "source": "Persuasion | Yascha Mounk",
+      "date": "Yesterday"
+    },
+    {
+      "title": "Robot hired to clean business reporter’s house makes it ‘messier’",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE44NXdGeVdEWk4tUGw2VDNabExLbjZzZExwVGtrS2JYa0VSLWxTQVpEeVJJS2VrTURxd1MyLWtnb0o1Zy1ucnFSX2dwbHAtN3ZsUVNXeTBxdEZFQUtha0l2THBRTnRHcWVQUGNWdjc5YlF5a29nYTRoNtIBfkFVX3lxTE50LURreUM0b1lxSm9pLUJGTl9Ubkg3QkpWZm5icHZFRE5kX1lXTVRXSHNJblVFYkhWeXkwRlY3al9wcFZaVExHRlRmc1psUmtfVjdTMXhCRXVtOWFuYTh0VncwajdCdEllcnhNRjhmejkyRTRGZUJUVENyMjhCUQ?oc=5",
+      "source": "NewsNation",
+      "date": "Yesterday"
+    },
+    {
+      "title": "Beijing Moves to Bar Humanoid Robots From Stealing Hearts",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNNThLekZVN19DSW5yT2JSM1BnVl85Y3dQTHA3LXpXYUVrTGNCaDd5OU1RdmpyWXhFRWRteUN0Uzd6NWRZUDl4Rmd3VlFVQ2lPTTRGeUxMY3RwT3VkYTl5b0RzdzZ0c0piUlNzSXZVcTFUZUtyTlZPRXVUZWpkLWo1OGEzdlZoTVJyMDQwU2RKZWNxNDhobWhuVVR3SW1MMEEzSnh3SHYzckJSU1Q4akhXQlFMNXRJdjEzU2s4VEttQXJKckFFQ1Jr?oc=5",
+      "source": "Bloomberg",
+      "date": "2d ago (Dec 11)"
+    },
+    {
+      "title": "Pentagon sounds alarm after China flaunts robot soldiers and AI-powered weapons",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNWGhoeU9KN1lxTlliWVdHSlpWOFN1Slk5d0dNbWhwWnRkLTBqcWh0TWFxVmRYN0V3VUROWmNkOWU5MkVMQWhwR2UyX3F5clpzV1lsWU91NmZzZXVPaDh5QkVTZHNldVg5dU1sbFdHLXJqRTBHeUVGTUJIbmM4VVhVU2x5YlZNWm01cWlodGNncUVYUjRzcDMyZDdZWVhIUjRNSW5rWGtRVEN4Wl9U?oc=5",
+      "source": "The Independent",
+      "date": "2d ago (Dec 11)"
+    },
+    {
+      "title": "Humanoid robot soldier wows China air show, but combat use may be years away",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNRnNleXp6SnNDUXhqQmVMaHVkMG00TjJwb2JtXzJ6YzRNTDJoakFNMlFnVDVCNmg2TElrU2doSDdEYjE3LTNXdW0tdU1CWUxvUWxGcGR3X19tcjRfN3B1RVQxX3FaNURPaXpxZHRMMEs5S3VZY1RKRzBYMWhzVzNpWGczenNYYTZEbHg2WDFLWHB6bmZvZ2VyeGYwQkRpWUVLZExtUGgzeHh4c0lxZ2x2amVpRnQ2SW5hLWdJ?oc=5",
+      "source": "Reuters",
+      "date": "3d ago (Dec 10)"
+    }
+  ],
+  "papers": [],
+  "companies": {
+    "usa": [
+      {
+        "name": "Figure AI",
+        "robot": "Figure 02 / 03",
+        "update": "Figure 03 Humanoid Robots Walk the Las Vegas Grand Prix Track and Pit Lane",
+        "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9JMVpabkFIVjlTbDZ4WTFlWmh4aDVnZHFsQWFMNzh3SHI2ZnR0RXVsLWlCT1ZVNzdjZDdZZzZNMzFuNkt2WU9Xd2ZmbnVTdllUdTV0U0RFMTJaVmctdUNIVE5MeHIyQmUxTWY3WTBWWWEzY1JqRWdrS2FObXM?oc=5",
+        "meta": "TechEBlog - · 2d ago (Dec 11)"
+      },
+      {
+        "name": "Tesla",
+        "robot": "Optimus Gen 2/3",
+        "update": "Lucid Veteran Leaves for Tesla to Work on Optimus Humanoid Robot",
+        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOdkZ6NDZuYWVBeUh5YVlTaW05ZlJfNUdzbmRUcGlpRlNlaGZjRjVXRVgwclI2OEcyZXpyMm5rcDNIWGkxUWUyZWdSVGpCYTY2ZDNNSC1pUHdpVFhLREhsSWxEbUlpYmo4U2RQbk1RNUpPTWRnOEhTTFNWaWc5VkNSdy1tLUl6cVJaSlNWVzE4NUVMSXR0M3FrRGIzVWtiakJQQlE?oc=5",
+        "meta": "Electric Vehicles · Yesterday"
+      },
+      {
+        "name": "Agility Robotics",
+        "robot": "Digit",
+        "update": "US Air Force Taps Digit Humanoid Robot in $2M Deal to Cut Aircraft Inspection Time",
+        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMmYyVExmdlFOdU9GZ1NxV01rTUVYRm1Fc1dVNGdudEg1bTRfSHV2aXVoeVdQXzZpNmxjMmMtVUN0dkZPbmJaczlndmZzM1ZVN3pDZGxzMmloN3AzZmRCTy01ZGt3UWpUbnpzRTBsRmptcUZ6T0s2UUUtbXg4ZWNMTEFITEg3U3FqMmoweU5td01VRE5ZckZsNGJoM2ctWFozQ2c?oc=5",
+        "meta": "Military.com · 2d ago (Dec 11)"
+      }
+    ],
+    "china": [
+      {
+        "name": "Galbot Robotics",
+        "robot": "Galbot G1",
+        "update": "Video: Six Galbot humanoids dance in sync on stage with robot DJ at an event in China",
+        "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNdEJUckw4MXB4clJqalhjcjczMEtMYU1UNGRGT3g3cTdLQ29XZGRXMXV3WFRlZk1EcVVqOXlJTDRqZldSOTU0a2tMZXIyT1J2MklHaWRfc1A3ZVhQYi11cEVmRjRSanJGSXBEZHE2ZHVIS2MtZ09VQnhLRDBVcUFKZG5RQWczX3lMMk9Z?oc=5",
+        "meta": "Interesting Engineering · 3d ago (Dec 10)"
+      }
+    ],
+    "europe": [
+      {
+        "name": "PAL Robotics (Spain)",
+        "robot": "TALOS / TIAGo",
+        "update": "Kangaroo, the Bipedal Robot, Leaves the Lab for the Beach",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5WUnNMamVsX291a3B4LXVydlVtdnU3V2lXVk83elVONDJQLTcwV0pwWlZ3OWpocWNKSW96NUthenFwRDlCRDJSX2twaEdYbGd3OWNNdjR1NWJXVHFWUm5QRWpnZGo1RGsyWk05Tw?oc=5",
+        "meta": "IEEE Spectrum · 2d ago (Dec 11)"
+      },
+      {
+        "name": "The Humanoid Co. (EU)",
+        "robot": "HMND 01 Alpha",
+        "update": "Humanoid CEO outlines predictions for humanoid robotics in 2027",
+        "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOcVctSHNTbkVZYk5GTDczOXh1UExHMG4taFNSLWxIMWZBY3ZWX1lfY19leTNTcU1yRUVKYnZoRkJYWmpoWW1ydUJMbmxoeHVzOHhtd1FUWjF6WVY1MTZoOGN3Mjl0TlJGaWxvN1FMM0xQT3BMVThXSVR6allOWWdXTGwzdmw4cWZXNXB5SklpbkdsSnBncGpCQlFfS3dCZ1lFRkVEY3JaMG5rdDQ5UDdfcGVsYmxwRklNbG96UnI0SmhzYVk?oc=5",
+        "meta": "Robotics & Automation News · 2d ago (Dec 11)"
+      }
+    ],
+    "korea": []
+  }
+}
