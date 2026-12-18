@@ -1,0 +1,166 @@
+{
+  "date_key": "2026-12-18",
+  "date_display": "Fri, Dec 18, 2026",
+  "lead_story": {
+    "title": "Inclusiveness at heart of AI development",
+    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBNVk1wR0JaM21Ub3N0VVk1MjBzMHNIWDR5aVQwMGdIOHRCejhiQmFMc3ZMQm5WQldLLXF2OGlqV0JiTml1TzUtUWZiNEhYRHRpUG80V2ZJMFJ5RHRIdEtpTEF3QWFHNS03NzBDS1dEaVl0VXBCUi1LYnlwRlcxZw?oc=5",
+    "source": "China Daily",
+    "date": "Today"
+  },
+  "secondary_stories": [
+    {
+      "title": "Embodied AI as the Next Major Evolution of Artificial Intelligence",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQVllYV0ozQzRRdlFXdjdWYmJIX2xfWjZZbmNXR3dTQU9FWHQ3TndzRHBxUEhIMFR0TTR4R0NwVUxKX2phWFFxZUU1YWY5dk1SU01DUWNmN3NtNFZ5ZmV3ckRsQ3NsLWI0aWwtTkdzUkNHekJycWFFb0gwU2tNdlBKcGo1ZXZpWWRJeTJKM1VTVERBZnpSQUhVeWRSTURzOFFaVEplRHU3NEh3TDF1TnpWcW9DM2tMbDRyRXhibWhR?oc=5",
+      "source": "Robotics Tomorrow",
+      "date": "Yesterday"
+    },
+    {
+      "title": "To adapt an AI model to a small device, keep its training notes concise",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPdEFrVWR3MTh1azBWdTJmZ29HekFYU3l1cXZ0U2tlNlBULXlHbjVmdXRKTm9wN1RoM2JTNkRIS1BlSFg1bjcyY2lkX3RBNWM2eDMzT2lvVHd4anNNOHRDMHNwdVBnREdZUS1ZRWxxUGtPbmxmN3VGWUxZd0dlOEFXdkdYcFBpU0g2ZGNwbFZuZkM1d0RYaVFv?oc=5",
+      "source": "MIT News",
+      "date": "Yesterday"
+    },
+    {
+      "title": "Opinion | China commands: Love the party, not your robot",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPcDVJdW53SkxBb1pqU05HNkFnS0VtRC12OGtkOXg4OS1lckFsY2EzdGZ4LXFVeS13VWlUQWZJMXVLOHdLTnIySDB4QTJoTUNyMHdmd09ma1R0ZzY1MW9ZZGlVM01yRkNnZXgzY0ZoV0hkSGFfUnFWMDgwWkVFbmw1Vlp3Vk04cktOeFJBWE9SY2FCemI0RExpU3l3dDlRS3pjb2tQNUFvWl94V24xQ0hmV3FrUXk4UFk?oc=5",
+      "source": "The Washington Post",
+      "date": "Yesterday"
+    },
+    {
+      "title": "How TARSBOT Is Moving Embodied AI From Demonstrations to Factory Floors",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1aZk5BWGY4RlE3cEpLRU5sVEdQTlBaTDc2MUxWNDFneElIMm5zd0lBc0pOMDZSNFlPQkdFUDdXYmVPcVlhNzl4c3Y4UVExcElzSXlkc2xsZjJENHJ2dFFwRk5UdnpOQUNZcVhpaA?oc=5",
+      "source": "IEEE Spectrum",
+      "date": "3d ago (Dec 15)"
+    },
+    {
+      "title": "Physical Intelligence unveils a new robot brain as OpenAI’s Skydive fuels talk of a ‘ChatGPT moment’ for robotics",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNRkVPZVNBbklBa1JYN0lxSldjeG1FVmx2RjQ4c2FURFphUng0UjRXSFhDSXJrMkJ0MFE0OElDZDB1TG5KZ0ZueW1YRGJtUmc2WEljc0pwcW5OZ0MtR2N4RHk0UlNIRUlyRUl6SG1yUUZjOUJ3VjJVYU51Q2ZOZFk5elpZS095ZW9mZWlEM0w4REtaY3dDVGpNc2hvRzFJajhZc1NOOUJaRE1nRURyY1pibEpTemFmNzY5ZjZWXzg2UEhRZEFwX3Y1MHRyUDVGTDRKMUR2N082RVlfdw?oc=5",
+      "source": "Fortune",
+      "date": "2d ago (Dec 16)"
+    },
+    {
+      "title": "Will a cuter robot get physical AI into homes faster?",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNbTVfeFBpMHozSDZVbXhpal9KS3JVb0V6Wi1qbHJrUUxlaU91a2UxV1NCS1FzRURrWUFyRWhNWWM0M29DOVZqTEhVNXM2QTFmdnNjOFJON2lDZkxQN1ZCUlZDR0ZWMlZ4anNucWxpMFlmVm5kRGJ6OTJCYTZPUU1QWklfMXo3WHU5QWtHVWIwdWU?oc=5",
+      "source": "TechCrunch",
+      "date": "3d ago (Dec 15)"
+    },
+    {
+      "title": "60 GHz Wireless Link Lets Humanoid Robot Offload AI Workloads",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxObUQ0bm5mMV9qZGVLWGlSM0RPczNoMzhZcy1QUEJ5bmJxbnNSbmQ1MVg3ZDJxNFhHNmdpMnVQeG04ajFONFJDeFRYdkpJdlgtQl9IZ2lnLUFFZ0U0ejJfWXlNU3NCSmRsRThEYkxMaVgwVlBZcEhMYTVRTlhVNF9VdWpFcm9xOGZJUUw3RDAxVjB0RTBBRV9KRVBWajJrWVI3SWNBb0d2YzY?oc=5",
+      "source": "Assembly Magazine",
+      "date": "Yesterday"
+    }
+  ],
+  "papers": [
+    {
+      "title": "Geometry and collective bubble response govern force generation in bubble-driven acoustic robots",
+      "summary": "arXiv:2612.25162v1 Announce Type: new Abstract: Small-scale acoustic robots can be actuated remotely through bubbles embedded in their surface. However, increasing the number of bubbles does not necessarily increase t...",
+      "link": "https://arxiv.org/abs/2612.25162",
+      "category": "cs.RO"
+    },
+    {
+      "title": "Toward Low-Altitude Electromagnetic Embodied Intelligence:An Ultra-Broad-Spectrum World Action Modeling Framework",
+      "summary": "arXiv:2612.25164v1 Announce Type: new Abstract: Emerging low-altitude demands are driving networks from connectivity infrastructure toward task-oriented embodied intelligent systems. As heterogeneous electromagnetic c...",
+      "link": "https://arxiv.org/abs/2612.25164",
+      "category": "cs.RO"
+    },
+    {
+      "title": "AMPLIFIED: A Modular Toolchain for Evaluating Deliberative Planning and Verifiable Execution in Robotics",
+      "summary": "arXiv:2612.25167v1 Announce Type: new Abstract: The wide catalogue of planners enables mission-planning solutions to be tailored to assumptions made on the environment and user needs. However, in robotics, the executi...",
+      "link": "https://arxiv.org/abs/2612.25167",
+      "category": "cs.RO"
+    },
+    {
+      "title": "Ad hoc Protocols with Code-as-Policy for Decentralized Multi-Robot Control",
+      "summary": "arXiv:2612.25186v1 Announce Type: new Abstract: Robots deployed in the wild will often need to collaborate with robots they have never encountered before. Successful coordination may require going beyond high-level pl...",
+      "link": "https://arxiv.org/abs/2612.25186",
+      "category": "cs.RO"
+    }
+  ],
+  "companies": {
+    "usa": [
+      {
+        "name": "Tesla",
+        "robot": "Optimus Gen 2/3",
+        "update": "Tesla Stock Wavers As Elon Musk Endorses Optimus Cleaning Crews For Cybercabs",
+        "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNODFoUEIwYVlJWlBNc0VxNUh0U1lraXF2Y2ZJVllUWHFyQVFidVlGOUJZVEMtQ2dzbm5HZUZPeFZPcUg4ckdrZ2FMeXR4N0cxX3lpemhpRWxfa3ZqTGdKVzZPT3pVVFlXMzc2MTd1dzB5Tm5BazZ3RTJrVUs1VmpNaUVR?oc=5",
+        "meta": "Investor's Business Daily · 2d ago (Dec 16)"
+      },
+      {
+        "name": "Boston Dynamics",
+        "robot": "Electric Atlas",
+        "update": "Actions and Agents for Long-Horizon Work",
+        "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE96bjFaU0pzYzRFWWlfbW4zeWZWOEd2dGM5QW9vdWVXRF9kYXp2MktEaGNHTmk3eXVSVC1tb2NPeHZ2c283RFFFdWcwUDFZbzlGSFdQTEl6WW82M084ZmFnYndWd2dpdllya0tSeXplWXVFUG56VFE5c0E1dHFTQQ?oc=5",
+        "meta": "Boston Dynamics · 2d ago (Dec 16)"
+      },
+      {
+        "name": "Agility Robotics",
+        "robot": "Digit",
+        "update": "Agility Robotics Highlights Growing Commercial Momentum and Advances in Physical AI",
+        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQYVlHeHhFYnVQN0ZVRl96ZXREMlVZaVN1alk1eUU1bm5jOUhEb3N0LW1hT2cwTlZLYThBTVpZWE5LdzBUREpGbllMM3RkNW1rUUdOc25QSkllQWtQQjZEZV9ESzExYW5qVDhteW1FNUZFaFhNT1VVYmdWeW8tUzNKZ3B3WUM1M0FEOTZtekkyTU5iX1c3dC1YR1VjN2JHR1liaDFYVTRIa3VrU0h0a01J?oc=5",
+        "meta": "Yahoo Finance · 2d ago (Dec 16)"
+      },
+      {
+        "name": "Apptronik",
+        "robot": "Apollo",
+        "update": "GXO to deploy up to 1,000 Apollo humanoids from Apptronik in the next four years",
+        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQlh2VDZDWkxLalNhakdOYlNBbTU1bEtaYmRDaXItLWlCT0hTbVhUaFpGdlJQMWVselBkYXpiM3d2UEc0S21SRGd5VjVSZnRubkEwZ3VZelR5bTQ3cmMzZU90YThvXzFKc2p3dUdrSzVVUzhRbThLREhTb19Wc2x0em5XTWp3RHpGZENnY0I5QjdOSWJYc2tqdmhnLU5CRXlVQUtNNERyQXhjaXlpeXEwUg?oc=5",
+        "meta": "The Robot Report · Yesterday"
+      }
+    ],
+    "china": [
+      {
+        "name": "Unitree Robotics",
+        "robot": "Unitree G1 / H1",
+        "update": "China Deepens Grip On Humanoid Robot Supply Chain",
+        "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5VbnF2X2R0emU2ZDljYUY2dERNN25tbVZoczVfdDhFTUthc1RqOG0wOE1PSUY5alA3Z201ZGNqelJ3eWkxZGtrNkpvemJXSHhmOTFtNmpUNzdvQ2NtaWVvWkl5NEd6YzZBeWtsX3c3bjJEdFRv?oc=5",
+        "meta": "Businesskorea · Yesterday"
+      },
+      {
+        "name": "UBTECH",
+        "robot": "Walker S1",
+        "update": "UBTECH’s Walker S3 humanoids team up with humans in mock cave rescue",
+        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNdjVyaEZXOVdzYzRaUTN2V21pa0ZoMm1BVkZfampsR0VCMldQNXJEM01uTXhwa05VLWVEa0VwaTBadHFWTnNHQkk2S01hQjc0WFZKcDRqZFVYYnJsclhBbnN5cEdRa1UzVGppbXRHQlBiNzRmWFpoUThwMzRUelBVcjFUWEZnSjR4a3Q4bGlsa29uWkNi?oc=5",
+        "meta": "Interesting Engineering · 3d ago (Dec 15)"
+      },
+      {
+        "name": "LimX Dynamics",
+        "robot": "CL-1 Biped",
+        "update": "DeepSeek invests in embodied AI startup Grid Robotics",
+        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPb2hGMEMtTlpvMGFmc3phdzJRT09XX1RJLW0ybXlTOTN5SDRsZnFTd2dWMlU5TEVLTU16UGFJS2lDUUdTY1NFdnY4R1hHLVp4MGNEM3I0Qk1WUWFocmZfcEV1YWV3THA0b0cwZmhMa1VEUllyOGhBYXBPYURTTXNhc0g5ZWJxcFFJMEQ1TG5IWQ?oc=5",
+        "meta": "TechNode · Yesterday"
+      },
+      {
+        "name": "Galbot Robotics",
+        "robot": "Galbot G1",
+        "update": "Galbot founder: “2027 will be a year of reckoning for embodied intelligence”",
+        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQeEdzVjNjODJVcTlQWHZ6b293TGdfNHIxVjJLM3VZWVBqS0lJUGp5SXRxTWV3QllzOEoyRll2ci1jTFJLSm5nTDEyRW5DbEFtd1J1bUgxZ2p5T180Q3dFN1F1V0N4eDRXSEFIc2lZYVlCdmxOOWw2QU1uSzVkYjZvR3RZb1YtNm9sNUNlTGhETWtrSDNrMVJUdw?oc=5",
+        "meta": "KrASIA · Yesterday"
+      }
+    ],
+    "europe": [
+      {
+        "name": "PAL Robotics (Spain)",
+        "robot": "TALOS / TIAGo",
+        "update": "Humanoid Robot Market to Reach US$122.83 Billion by 2035 from",
+        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPNlhmdExfcFJsbWJjZnF0eHFQSVZrX1MzX3JGVU41QXluZ0h0QnBrM2RUQ1hFcGxNWDhCSGYzVlVHeXF0RHBNWE94cDlTMXpRQ3ZiZjJTRDV2TnBuelJZWVYtRDZ4SVlCekxvWjFlTi1YY2J5TmZhR2Y4UXJsRkN4YjNyOWRVWFd3SlBJWWx5c3RCN0JobEkzTkZhbDB6Zw?oc=5",
+        "meta": "openPR.com · 2d ago (Dec 16)"
+      },
+      {
+        "name": "Pollen Robotics (France)",
+        "robot": "Reachy 2",
+        "update": "Reachy Mini shipments hit 14,326 in 2026, Pollen Robotics says",
+        "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5IUm9kY0dwNG4wRzBTQ2NCWXdCTlhLUjNVUUliRlBnc3lWZWJCakl4TnhoazM4X05yUDFOUTZLYS1Zdw?oc=5",
+        "meta": "Digg · Yesterday"
+      },
+      {
+        "name": "The Humanoid Co. (EU)",
+        "robot": "HMND 01 Alpha",
+        "update": "This robot reacts faster than you can blink",
+        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPV3lOT3FUS3BwQ0VHRWlzNzRZR3kxVlpCdVlpUFpwSUtGd0JhZGxINThtdDVtQVNoQi1BNy1aY3IyS0pmNXpFMXo4ZzViWFBjVmNuT21hV1FoelZWUS1vNE52bUlmeVRpWFBvVU9UMDh2cFpQMUZCdFlJbGU0bmJ4TGM0UDctQmQwVVhaa1ln?oc=5",
+        "meta": "Interesting Engineering · 3d ago (Dec 15)"
+      }
+    ],
+    "korea": []
+  }
+}
