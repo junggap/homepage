@@ -1,0 +1,148 @@
+{
+  "date_key": "2026-12-20",
+  "date_display": "Sun, Dec 20, 2026",
+  "lead_story": {
+    "title": "Embodied AI as the Next Major Evolution of Artificial Intelligence",
+    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQVllYV0ozQzRRdlFXdjdWYmJIX2xfWjZZbmNXR3dTQU9FWHQ3TndzRHBxUEhIMFR0TTR4R0NwVUxKX2phWFFxZUU1YWY5dk1SU01DUWNmN3NtNFZ5ZmV3ckRsQ3NsLWI0aWwtTkdzUkNHekJycWFFb0gwU2tNdlBKcGo1ZXZpWWRJeTJKM1VTVERBZnpSQUhVeWRSTURzOFFaVEplRHU3NEh3TDF1TnpWcW9DM2tMbDRyRXhibWhR?oc=5",
+    "source": "Robotics Tomorrow",
+    "date": "Yesterday"
+  },
+  "secondary_stories": [
+    {
+      "title": "China may lose the lead in humanoid robot race against US, industry experts warn",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPWUQzRENvcHFaZDhGRmZXRWdkTHFndnh0N0xvZV9GSmxPYzM3RnkzTDJjaTVXa3VBTmRvOWxwbmxmVmdQeWFnWkV2ZGJtQU9sQUg4RjlMSW15UDMybjJ0UGRCdUllQXZ1M2pTdWpMeTF1QVJINkhXTC01Q2JuZk9LcE1pZW10VXRtb3dFdW0wTHdWVTd3RnB3c1l6QXdaQmU1THA1Yk9OcW9aZ1NRN25VMWdhVG5DcW1mN2hIRWNJVlRwMy1nenF0bGhR0gHKAUFVX3lxTE9UQUY5VTU4UEdXaldoZ3BSS0U4SmZGVUV1NFgzZ3I0SzFKRlpnX09aVENteDVLb1NoaG1paUE3WGt0bjE0bk1OeWVrcnBTaXdlT1ZlUXBtLXFJWXV5LXVpOE0zb3FvaVZOQjZ5aklUM1o2LXJGZG1FXzlYVWE5UUQzQW5kd0RrVTBDcFdiOW1NVG5fZXJTeEFuVlo4eVktZXR0ZFZqR1k2M096dTAwby1pbGx1VzJ0ei1mNk5ONTZqTnQwc0hSSnV6SEE?oc=5",
+      "source": "South China Morning Post",
+      "date": "Yesterday"
+    },
+    {
+      "title": "X-Humanoid Unveils Wheeled Humanoid Robot for Industrial Work and Three Core Embodied AI Models",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQSnVEM0JDakh6MzRNTW9yb2Y1dWRuYVdpUXpUNk9vSjJfUU81T1ZTVjJpVTRDZGREalhzb2Z1M0k2dVM0MUN2NlU3STd2S0xoeXNJU1A1WEpKclJWYlRuaDNmOXowTG9tU3k4bjBpdXpwRUctcGJYNzdSaVVGY2FnVnNFdUdwNEE?oc=5",
+      "source": "Pandaily",
+      "date": "Yesterday"
+    },
+    {
+      "title": "To adapt an AI model to a small device, keep its training notes concise",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPdEFrVWR3MTh1azBWdTJmZ29HekFYU3l1cXZ0U2tlNlBULXlHbjVmdXRKTm9wN1RoM2JTNkRIS1BlSFg1bjcyY2lkX3RBNWM2eDMzT2lvVHd4anNNOHRDMHNwdVBnREdZUS1ZRWxxUGtPbmxmN3VGWUxZd0dlOEFXdkdYcFBpU0g2ZGNwbFZuZkM1d0RYaVFv?oc=5",
+      "source": "MIT News",
+      "date": "3d ago (Dec 17)"
+    },
+    {
+      "title": "Beyond the hype: The race to bring robots into everyday life in Asia",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBrWVVvT3UtQnEySFRoSEpGZ3VFN0xnZzNVbTR3Wmk5cHFjbEE2UVhaR3RLdlNZdThSWHdJRlhFU3ZYWndRR1pmTHRqd1NkLWsxTDNyV2dPTnNuZjJQNjZmYUJnTkYyR1o0allKU2Vn0gFzQVVfeXFMTVBycVN4OFZOOE9BN2djNmVEcW9nSmp3ZVlIWWVzRmx0RVE2Yk1lRk1jQldJaXlUVWpxWmpNc09GODNsemRVaE1XOVF2d2owcmVxSEFTWjZQRU9hYTNGUlJ1bFQ2dWttVW5HdlJwUl9SRmJ3NA?oc=5",
+      "source": "CNBC",
+      "date": "3d ago (Dec 17)"
+    },
+    {
+      "title": "Physical Intelligence unveils a new robot brain as OpenAI’s Skydive fuels talk of a ‘ChatGPT moment’ for robotics",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNRkVPZVNBbklBa1JYN0lxSldjeG1FVmx2RjQ4c2FURFphUng0UjRXSFhDSXJrMkJ0MFE0OElDZDB1TG5KZ0ZueW1YRGJtUmc2WEljc0pwcW5OZ0MtR2N4RHk0UlNIRUlyRUl6SG1yUUZjOUJ3VjJVYU51Q2ZOZFk5elpZS095ZW9mZWlEM0w4REtaY3dDVGpNc2hvRzFJajhZc1NOOUJaRE1nRURyY1pibEpTemFmNzY5ZjZWXzg2UEhRZEFwX3Y1MHRyUDVGTDRKMUR2N082RVlfdw?oc=5",
+      "source": "Fortune",
+      "date": "4d ago (Dec 16)"
+    },
+    {
+      "title": "China’s X-Humanoid unveils 3-billion-yuan five-year plan for embodied AI advancement in Beijing",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5GelhqWE4yVXJnMG5TaUVhbjJlWG9WZlU2RmhselNsUzMwU3BnZ2p4dzlqeWIzNUx1RG1lTE9fN0QxSVRJRVZSanJfX0RoVTVoT3RvM3JrOXRYZw?oc=5",
+      "source": "Global Times",
+      "date": "Yesterday"
+    },
+    {
+      "title": "NPU Games: Six AI Chips Give a Humanoid Its Eyes in a Dodge",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNQklscFBuVnc5MTRydFBOTnR4TUVXblJ3U0V5S24zNEZtNklmOXNodnhWZDVmVmtoRS1hdWlaZWUzRTdDS0F5d01leTFDWDJxSENWelNWTlVKbUpidy11NlNSWlBlSzQtR1VLbHlrLUhJRHNpOUowaXBfUFFvSEZNUnU4ZlN5M29vTDBBdnR6VFctVkV4aVRWLWJUZmI?oc=5",
+      "source": "Hackster.io",
+      "date": "Yesterday"
+    }
+  ],
+  "papers": [],
+  "companies": {
+    "usa": [
+      {
+        "name": "Figure AI",
+        "robot": "Figure 02 / 03",
+        "update": "Improved standards eyed for humanoid robots",
+        "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9jOGM3TEZvSWY2VG55X2phc05kSXJKZVU0aGxvdXpQWGZGSGdvelNjYkZYb0dIUktpMkhTU2ZUNmgzaThDcG5JdWZMRHptZDRIM012TUtRVE1pSzFWNThlWkdzbFlSaFRWWE94QVpYN3FRVWJCcXhhQkU2MHdOQQ?oc=5",
+        "meta": "China Daily · 2d ago (Dec 18)"
+      },
+      {
+        "name": "Tesla",
+        "robot": "Optimus Gen 2/3",
+        "update": "Tesla Stock Wavers As Elon Musk Endorses Optimus Cleaning Crews For Cybercabs",
+        "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNODFoUEIwYVlJWlBNc0VxNUh0U1lraXF2Y2ZJVllUWHFyQVFidVlGOUJZVEMtQ2dzbm5HZUZPeFZPcUg4ckdrZ2FMeXR4N0cxX3lpemhpRWxfa3ZqTGdKVzZPT3pVVFlXMzc2MTd1dzB5Tm5BazZ3RTJrVUs1VmpNaUVR?oc=5",
+        "meta": "Investor's Business Daily · 4d ago (Dec 16)"
+      },
+      {
+        "name": "Boston Dynamics",
+        "robot": "Electric Atlas",
+        "update": "Boston Dynamics targets 2x speed improvement after Atlas pilot",
+        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOYXRJMm14V0xzckszUlJ3cjBnZmtFZUNMcjZzZVdrblcwaFp1VkN5TkFfS0l6TnhzR1VlMlRNelRRaGtIRUJYSHh4Z1ZPMWp6dUpiZHNqSXhxczVSajVXU1JFR2NVUDVoc19aUDM1c21iWUNnUkNpZ2hSSmVCRS1WYXN5cXVZeEM5b2ZEZWp5ZG1pZC1SSnhiRUhR?oc=5",
+        "meta": "The Robot Report · 2d ago (Dec 18)"
+      },
+      {
+        "name": "Agility Robotics",
+        "robot": "Digit",
+        "update": "Agility Robotics expects $183M in expenses in 2026, with \"negligible\" revenue",
+        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOV3dEZmpXZHZhN2h1NmFzbG9WTzZKNmRrVGcwSTVENTJtcE5YQkxWQ0dTckYzWVlUd084OHRkdEdPbU1HZVhZRUlfUnNibjlOYlhqSTF2YjZaYWQ1dlh3dTNnX2lmcGdwV2RJdTZqRGdJelYtRVNla3U4R0xpbjZPRmdud1ZDY0s0RElEVzcwU2gtSE1HLTE1SnM5UWozVGJZdFlaVmFfVDc?oc=5",
+        "meta": "The Robot Report · 4d ago (Dec 16)"
+      },
+      {
+        "name": "Apptronik",
+        "robot": "Apollo",
+        "update": "What a 96% Success Rate Doesn’t Tell You About Humanoid Robots",
+        "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE16aEVvb1dQMmFkTV9DQXdfMFNrNThJdl9mSVZHS2lDSExsdnJubW9mVTNlNS1SY0NvMlZVbDlseWhWMUJXelUwaEN5V3MtSFlxMHBoSDJzZERLay1pOVNXT0RRMVVhNkhDT21DMVBXV2l6dUNm?oc=5",
+        "meta": "Unite.AI · 3d ago (Dec 17)"
+      },
+      {
+        "name": "Genesis AI",
+        "robot": "Physics / World Model",
+        "update": "From digital fabrics to robot training: Style3D explores the physics of deformable objects",
+        "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPb1JPWmNuYVBJdXlwU1JWR0lGdTVyUmNWcGZsOS0wRFlJa1MzNzBUVERqUnlTSzNGNm1veGhhaW5JRVRXc1h3b3lqYXJSSkZRaU1nV3hMeExmV0pEOU84MS1MLVJBZjh3cmZKMEJBYUZtV2dianRtSkJGb1BxM1R5N21pNWpxZlczZWMxckJsaVpMdUVtXzhfY05jeXRlMHdrSE8tcGtWdEtyZXB1dllGYWVDQWJjQ2dWSTNnVlFWQkJDSExScXdFUDRGbjN5WWNWcV9sQlk1N3dKOUt2aTJN?oc=5",
+        "meta": "Robotics & Automation News · 2d ago (Dec 18)"
+      }
+    ],
+    "china": [
+      {
+        "name": "Unitree Robotics",
+        "robot": "Unitree G1 / H1",
+        "update": "Toborlife AI Returns to CES 2027 with Unitree to Demo Humanoid Teleoperation and the Toborverse Data Platform",
+        "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPN2RURzRReF84TGlOTVNrd2owTjgzdTk4UkplTGtGUFM1X3MyVTVMcDRWRXI4SUx4d1lJbFltd2xiUGhzWG93bm1faG5GNThROWdPQXpFdDVKOHNQTWRJeE9BVmxtVmFibmpvQmhZX1VxUlNyYmMzeTZ6LTlRMUdMZEhXelgxcGQwcHloU0M0bE1oNEpHOE5adkR6cERvRzNCNjM2R0F6Yll4c0QwQ1lWTWlXZ0FBc193WHVfSlU2bTRCUnZtMWswM3ZzaEJKWnVRemVHMU5TYmVYT3lCY2ZHenpPS0Q4RGgxSFd3VVo3ZUQ?oc=5",
+        "meta": "Detroit Free Press · 2d ago (Dec 18)"
+      },
+      {
+        "name": "UBTECH",
+        "robot": "Walker S1",
+        "update": "Ubtech Robotics Extends Reach From Navarra Pilot Programs to Telecom Storefronts",
+        "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQRk9xNWJqRVpJWWxRXy1CSVhjTjRuV09Qd3VCcEFmRnBZdHZza214VWJHNmNrNjVYMkt4R1NhemhCWjYtUTd3TnFKSkp5Ynk4RU10bHlxX3F1OEpRUlVDZUsyOXpKTV9Tc0Ntei1VdVRJWEY0M3FGdGxNN3pTdDZGcDNLeWdZMjJGS1hnQXVoRDZZV0tIQUxpaFdWV0w3MnVPSlpLU2lmNXVRa3RIME4zYU9NYndFbFFFUXd6LVlTUkFFX0QxZDNydW9hRUtHN1dMdFZWdTlpMUtIRnE3ektJamdFclNnQmM?oc=5",
+        "meta": "AD HOC NEWS · 2d ago (Dec 18)"
+      },
+      {
+        "name": "LimX Dynamics",
+        "robot": "CL-1 Biped",
+        "update": "DeepSeek invests in embodied AI startup Grid Robotics",
+        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPb2hGMEMtTlpvMGFmc3phdzJRT09XX1RJLW0ybXlTOTN5SDRsZnFTd2dWMlU5TEVLTU16UGFJS2lDUUdTY1NFdnY4R1hHLVp4MGNEM3I0Qk1WUWFocmZfcEV1YWV3THA0b0cwZmhMa1VEUllyOGhBYXBPYURTTXNhc0g5ZWJxcFFJMEQ1TG5IWQ?oc=5",
+        "meta": "TechNode · 3d ago (Dec 17)"
+      }
+    ],
+    "europe": [
+      {
+        "name": "PAL Robotics (Spain)",
+        "robot": "TALOS / TIAGo",
+        "update": "PAL Robotics TIAGo Delivery Video",
+        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1yWWZJdWVGSC1CYTJJSGk5cEQtSlMwWWZWbjBVRjRJSzRTQ2lrUjI5UldCOFV2ZEF1RVhmZVp6aVphTGxVeU13RWJPZXp0dmo4aGg0Njh5SUphV1hpdUNnZjFPalBuWXh1bUhzak11OGxpcEk?oc=5",
+        "meta": "The Robot Report · 3d ago (Dec 17)"
+      },
+      {
+        "name": "Pollen Robotics (France)",
+        "robot": "Reachy 2",
+        "update": "Reachy Mini shipments hit 14,326 in 2026, Pollen Robotics says",
+        "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5IUm9kY0dwNG4wRzBTQ2NCWXdCTlhLUjNVUUliRlBnc3lWZWJCakl4TnhoazM4X05yUDFOUTZLYS1Zdw?oc=5",
+        "meta": "Digg · 3d ago (Dec 17)"
+      },
+      {
+        "name": "The Humanoid Co. (EU)",
+        "robot": "HMND 01 Alpha",
+        "update": "Quadrupeds! Kyon Rocks Arms, Mini Pupper 4 on Offer, and Lynx P50 Zips",
+        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA3WUxGbGxlT3U4VUc3T3ZmaDlVbDdKdUxfZ3V4VHJ1bF9RUFo1aEFTb3IwU1p5N1VkcVJSYnJNTzBicFNtcVFsWkJJdEhRNFZ3QnBVVEFpRzF1VnZmRDhnRkpEYVlYcUlJTGc4?oc=5",
+        "meta": "IEEE Spectrum · 2d ago (Dec 18)"
+      }
+    ],
+    "korea": []
+  }
+}
