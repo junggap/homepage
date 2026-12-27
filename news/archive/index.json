@@ -1,5 +1,97 @@
 [
   {
+    "date_key": "2026-12-27",
+    "date_display": "Sun, Dec 27, 2026",
+    "items_count": 17,
+    "items": [
+      {
+        "title": "Europe bets on factory know-how in AI robot race against US, China",
+        "type": "Lead",
+        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdUFtdDZUR1M1WTJlVGJNWnhWTGthenhpTE5Bc2EwazlxWHZJRW81VnNiaGJOZV9paU5vVnFXczA2TzBRQU9NaDkyTmN4U2g2ZHBVUy1qaFIzdFhfX3dkb2NZZEJtWGxFMlFPTWVHV1VKUjd4cVJna2pYMHdEc0YzYks4ak9BX21tUWk3UE5LWGNzbnJRTVo0enpMbmlxeHJqNFlNaU1vQnhDd2c?oc=5"
+      },
+      {
+        "title": "Researchers built a humanoid AI that learns walking and object-handling separately and links them on its own",
+        "type": "Industry",
+        "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQUV8wYVhpTFh4S1JLdWJaSUhqUlBQSURnQUtZeDVaMzV4WmRMTno1MV9qd3JaRG9XcXVFYWNGNllnQVpRU2hieE5jb2lRTTQyQUZmM2cyWVRrYVJ4dkJwck85dklJZ1A2aGJBVTNKdkV4RkY0QlpOZ3htNWZ3S182bjhxUEJReUlRb0UyRHA3SjhWZTB5bDFhSzE0VkxFcEJ6UWF5REhMbm9hdmsyWUJjN1FhZmtDMTJWZ2Q4bWxuUzJjMWF1R0otU3NoY0hLbUF3T2kyT3R3?oc=5"
+      },
+      {
+        "title": "Japan’s Atom & Renesas Partner on Humanoid Robot Chips and Factory Applications",
+        "type": "Industry",
+        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNem5BT01wWDdQV0s4a2o2dXl0cjVHeVlnY0VyTHNkb1AtY3BiZHE0OVVaTkp6TmhNaXhIZUxMbFFuMWEwOTFISWx4YnFPTDd2bE9SVVI0YTVma09LVUxicnBueVNUamFzNjU0eElsQWZVdnhQV0pxazE3b1JfcFBfTTQxQlpxN04wYWstWnFhSnRteG4tLUVqdmFmdnJ0S0ZhR2ZYQ2wyMTNuYWhmU0hjSEpkWWI?oc=5"
+      },
+      {
+        "title": "Wireless Connectivity for Physical AI Part One: What happens when a warehouse robot loses Wi-Fi?",
+        "type": "Industry",
+        "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNS2FsS3M4ZEROclRQUkF5Tl92QVlMdUQ2SjF0NWRYSGNqclYtZUFsTWotSmRUaDJjaFY0QnRlbW5lbE5VX2VMVHFrMzRSTk00NlBxZ1BsX2ZBY1RCTS14NGJjTkNrWWg5WUs1TDQ0bFY2ZDRHeVJ6WXlxU1REZTAxM09Ma08wNXJZbWR0c0MzLW85S0Y4cERER1BVc0tNazNWU2dhVHJZLU5IVVo5Nk5QVkZCWUNpWlNjVG1sZnZ5NWdhVE5paVN2cHh5MA?oc=5"
+      },
+      {
+        "title": "Embodied AI in 2027: A ChatGPT Moment and an Industry Shakeout Loom",
+        "type": "Industry",
+        "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPeUE5bWUyOVdnV3NPVFhJSy1vX1dDa0c2UVA3WUwyWURSVFJ5d1BldUVXTnBFT0ZHai1nSk9sRTlZNzZ0STAxODV4TE1CcGdrc2cydU8yQVk0VzgyNDdNSkx5SW1VZko0MjA3U3l4cmIxUElGd1ZWZkFsWTR3T3ZtSm1WY05EZGVZTkhkODktdXlQVVNtbzFWRkFLWGRISzhJVlJqVnJmbUpCUGJqYlBKSldSU2doR0hvSks4Sm1WamQzSEJUd3Mw?oc=5"
+      },
+      {
+        "title": "San Jose robotics startup builds facility where 400 humanoid robots work around the clock",
+        "type": "Industry",
+        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPcGdFbVEzczN6ZG9BcGdzVWdDa0o2ZHQ4bWZKcW93MXgtQTlaNk9KVVFkTHd6TlF2TXZhQ0gxcFRXS1FCdlF4blFNX0lCRG1mMVNsOGpYWU5RdjFycXVMeU5FdUx6SU05cUs2dUNiNkQ0czdqWWhWWHlqM0MtSV9ocnF4amtPR3pQWUkxcy1tWHhPYWdUUUE?oc=5"
+      },
+      {
+        "title": "Europe bets on factory know-how in AI robot race against U.S. and China",
+        "type": "Industry",
+        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPNG9waFk2QWJYSnFQMW9WVnpSWnVBeDVaNkphRGo5SER2OEppTTU0SGl3YUR0ZlFwemZXOElWNFhLNTZVUnlMR3JHTGxmc3NTMFNaYnFTWVdsajN2WDN6eUVSdUdYdy01WW5zZUxGNFhNVXFnSW1wcHZCTFFwZEI0WnJVYmFQb2ZCTkpFLWxxLW8?oc=5"
+      },
+      {
+        "title": "The Top 5 Robotics Stories of 2026",
+        "type": "Industry",
+        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8ydnBJUVVqQ09NaWxXaW1kdTZVdWNWMjZUM3Q1TGZyUGJEbnVrZldTWGx5VDdSaXVhd1ljYXh0UmF6Q2d1NUswSnFIcDZsWVAzUmxsSUU4U3ZxaW9QMkE?oc=5"
+      },
+      {
+        "title": "Figure AI: Video: 400 Figure humanoid robots learn to wash dishes together",
+        "type": "Company",
+        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNaHZsV0JSY28zMjVpeF9Ia1RWQTBtTWhMd0tKakNwa3FTcHJtNnFjRWZQV3ptNHQ1YkpxR0NaUlQ2V0J1VGdDaExnZ3VmTUR1eGYxRXdsNlRBXzF4N2ZUcVAyLTdPdGpvWmNzcHFrSWc5ejIyMlFtVUptT0xVM2JzUmRaWUdaR1dLMVhiYWh1UkFLN3JBNzR0aWFrTzJmTDBydzk3MEMyNDlXWTg?oc=5"
+      },
+      {
+        "title": "Tesla: What Robotics Experts Think of Tesla’s Optimus Robot",
+        "type": "Company",
+        "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxOdW5uUnIxVjNDdFByVEhZWDFkUURPSUV0Qnl5aTE4aW1PNUloWlRKMXE3MGszUi1fclNkQXBvNlVtbGp5R1QtTjQtWm5CdVhpdWluWjZKT0g1S050QVpaalZfaEd2RC1NVU16RDk3eW1wcW8zX2doOF93SHoyeVVoVkhRSWFEN0lfdmMxUjJkdDZzc2lCZ3NQMjlOdlN3X3JjMmpLYThEakMxMWUwakVQRjNrLTdzRkxfMlFsR2hqcGVfZjFLbFhjNkNqc2ZGWmxWby1nM0Yxc1IxS1JMT2x4Z09iWmhJa1EzeDFva1Y1MnVGMkRKekNRdzVZM2t2LWJaZGpPb1c1bTFRM1VMMTFIZFpLa3hwUQ?oc=5"
+      },
+      {
+        "title": "Boston Dynamics: Hyundai Brings Boston Dynamics’ Atlas Robot Face-to-Face With Its IONIQ 5 Robotaxi",
+        "type": "Company",
+        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOcTJ3cDA0ZXJhMDl1S1ZUNHpSem1hM2NNbVZzTm5hSkNlendtQWNtUmxTcHNaSUE2MURndS1KVjJ5MHB5czVHY0ZFTEprSTZNNzI2T01oVHhmOE1Dd0FFd0dqbzdxQ0djS08xV1NUOGhqbDhiMENPN2k1MTdGcXBSanVBQkFaZlN6SlRnbmM1U3pLZmY3YW5NZ1dIamNuNEtZcFNZVFllNFVQTV9nVHBjLW5iNXEyQURzMTFoQWxB?oc=5"
+      },
+      {
+        "title": "Agility Robotics: Agility Robotics Brings a Digit 5 Prototype to CES 2027’s New Robotics Hall",
+        "type": "Company",
+        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPb2tZOFN2OE91MUlqLUNpWjVWbFB5TGJmT2pldl94MU9VNE9DSmhHdXhJbEZPeUl4czNTcGNvTkpPWllDXzA4aXFBckU2ZEhaYkNVSEV0ZGw2eEx5WDZ3el9QTi1JcGhObUxLaDJidjV1QWhtM09ZSFN5ZFFqdnNTZw?oc=5"
+      },
+      {
+        "title": "Generalist: Light Origins Unveils LightManip-0, a Generalist Manipulation Model for Cross-Embodiment Robots",
+        "type": "Company",
+        "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNQVVfb29sNk14OXdrS1M4cTBTbmJrQWxsSFRhb2l3SVU0VnFDNWhnVWppS2I3TFlwRlJkVldMaGRwd0VaMWw2aUFQcGNQcWxDRlZ0bjdYek9INGNXbV9Jbm1hTzJGdjlaWThqQnVjZmJCdU5FeHJpZXNjOGV1cmIySmlkcjllN0pqTkxB?oc=5"
+      },
+      {
+        "title": "Unitree Robotics: Unitree brings humanoid robots to a car parts line as it pivots to industry",
+        "type": "Company",
+        "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5vb2VIM1FsM2RSZ1BQTjBXbnlSMFFaeG9SUVRZczJjSE52eEFmWXU3Q1BMbEVnOV9sZm1rZ3QwTWw1THRtdFBIY29XRWZJYWtmWk9YZjg1Tjl1eGFkM1dYQ2xFMC1aVEVtQ0tMMDlxSlhYTnZMcG93?oc=5"
+      },
+      {
+        "title": "Pollen Robotics (France): Reachy Mini shipments hit 14,326 in 2026, Pollen Robotics says",
+        "type": "Company",
+        "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5IUm9kY0dwNG4wRzBTQ2NCWXdCTlhLUjNVUUliRlBnc3lWZWJCakl4TnhoazM4X05yUDFOUTZLYS1Zdw?oc=5"
+      },
+      {
+        "title": "The Humanoid Co. (EU): Robots That Walk and Think: Global X Humanoid ETF (ASX:HMND) Meets Early Turbulence",
+        "type": "Company",
+        "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPaDl1UUFSTkp2eFNIMVhIZFF2ZHUybm5iOFVRX1NGdFVSWF9IZ2ZpVU5xdjNWc2pvaU4yYTQ2Y3pGbHpHVFR6Y19LUFZLT3dGOEdBbEx4b05qaG9EUE1pQ0FzaUdWNEszc3Ewcm9IX2JQRFYwWmNlSkY0eVpEZV83S2tzR0JrWnk3N0RTaEVNS0dYUnZYMmZNWUhGMXBWNFF6bnE0Y1U2ZFViRlA5enAxbHRiV1NDSHJ5Q2cxaDVWN1JOYUlFOHZVb0F5aw?oc=5"
+      },
+      {
+        "title": "Doosan Robotics: Doosan Robotics launches AI-powered palletizing system",
+        "type": "Company",
+        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPWjBwNXJuOVFrSkRrbTlnTzNqdmM0clh6T1NSbmtENlBzbFVIcFJ0N3Q3OV94TWZxenhmcEtJRHRiQzJHbm5abDZKQVdqZmFINml1NWJBbGdKY1FuV0tNMVMwLW54N2FwbF9JTFc1Mk9hSjlMUkptdTdXNWRoem80Z0JBdzdRU0RKVTNLSTBaSQ?oc=5"
+      }
+    ]
+  },
+  {
     "date_key": "2026-12-26",
     "date_display": "Sat, Dec 26, 2026",
     "items_count": 20,
