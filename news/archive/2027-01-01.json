@@ -1,0 +1,166 @@
+{
+  "date_key": "2027-01-01",
+  "date_display": "Fri, Jan 01, 2027",
+  "lead_story": {
+    "title": "Project Overview ‹ 12 Predictions for AI 2027",
+    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE13a2ZiUklCdlFxdWo0RU9zaW02dG9EUlU0WDBhZW9FUE5aNDNhZUgtbUw5aExyTXZJQ0VXVnZYZlJUUFVBeWNONnBhSlVNNy13VldOeXlUc3pzZTNvSzZzYnNtdXF2LVE5S0pTM0w4NA?oc=5",
+    "source": "MIT Media Lab",
+    "date": "Today"
+  },
+  "secondary_stories": [
+    {
+      "title": "Humanoid Robot Handles PIPAC Room Watch After Clinicians Exit",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPc2NZam94WElQSHpwYUFxcl9vR0FSMFE0aTVyWXItVFBjcWNGNGRVMlZwLVA0TlNsUHdkdmQ1cUlQaUxrdExnUUppT2lYVVFmWTNnS0Zfbmh1S2JQVHY4ZXNnZ3dpaHAzdzVBSE5WQjVUa0pzWWtMeVJmSnlUbmdPc2dFZTh1R0tfTXZj?oc=5",
+      "source": "Unite.AI",
+      "date": "Yesterday"
+    },
+    {
+      "title": "\"No teleop\": Tesla unveils Optimus Gen 3 playing soccer",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOVW9lNU5RR3RGYW9uNTNpTHhGS3NCMm9yc0x2MzVTc3VZMTZpSzNvM3gtWFhPZU4xTTVtSzc3RF82ZHRIY1NGb2ZNTC1XZ1hXWUpzcTNFSmhqOHhHT0NMbWl3SmdwZWNvb09YNnlTLUoydVlFWXhSVTJnYnhzT1J4QU1ZVHZZNWV6YktKX3NmQ05JUEJZZGt0c0p2UQ?oc=5",
+      "source": "Inven Global",
+      "date": "Yesterday"
+    },
+    {
+      "title": "China’s Pudu Robotics Raises About $150M in New Funding at Valuation Above $2B",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZVYzaTNOdmFUbS02dzBXclI2eFRyMGYzV0JlMDRjOHpVVnVkcDRBNGtmMTI1M3hieFBYejlZM29LaUY0bzNxdG9rNncwNFRBcmZwV2JseVR3eUFqY1QtWjRmWkRiRHNBekZaUjQ2VzNBUlhyTUxQMUJPUXJTVnlBOHpBQzM1YWZLOFlkM2JURmJ2cHE5YWZoRVotTjY5cGZQZk5rRVB4TTBUNXZEcy1mSm9WRQ?oc=5",
+      "source": "AI Insider",
+      "date": "Yesterday"
+    },
+    {
+      "title": "AGIBOT Unveils NORA, an Advanced AI-Powered Hyper-Humanoid Robot Built to Perform and Interact with Audiences",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQV1daMUZ0aHAxUy1rZzFOU2NrRmI0MHlBM1hQQk5hTUdCUE9VcHd0LTRMVnJ3aVhFZG9oUEljSXNmVFRMVkRrbU5SN0RUcF90dkx0QjJpbFc3WFVLMjZxbVRjV0hWNjQ4Ry1EQ1VwWkxKV0RkRlh6YlhwMXRxU1FPTHZQVUZ6RVNyX1N2UE1TejV4QQ?oc=5",
+      "source": "AgiBot",
+      "date": "3d ago (Dec 29)"
+    },
+    {
+      "title": "Robbyant raises $890M to build a general-purpose robot ‘brain’",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOdXdDM0cwVGluTldEeXRtRkhDbUdLYThDempnb3ZHZUtJZWtyYmF0UFFieWU4VU5yVnJDcm9DdEFRZTA2TEQ2SmY1S0Nta3JNQVNDUTlvakxqcWpGcTJLSVlRX1Bmb2ZzTWdJd3FCUFNtQm91dWlTblMyT2hRM2VvYTBrY3A5UW5HSUxidXdwSzZrR00wN2hzMXBKSkU?oc=5",
+      "source": "SiliconANGLE",
+      "date": "3d ago (Dec 29)"
+    },
+    {
+      "title": "Shanghai Releases Plan for 20,000 Robots in Real-World Use, Never Defines ‘Use’",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOeG9SZnBVOWQyMzh0WTRrZGVfYWJmcEFMUU1yQ1pZaHAzaUVJUkoxVEQwX1piZ3dMby13anU2ckNoenFEWXZXczFYOVJ5ZnJlZ21zSFhCQU1CT2x0R3RnMG40WllORUZlc2VIanRqQ1ZKRm9zM29XbDRBbkNCSzgzTnVnMkpXRDFPME9FMGpnWDBtQW8zWDNmaHFSV1dtTnJkS2NMY2VIS1VFU3dBbHczei13LUFBQU8yenJJX3dyOUE?oc=5",
+      "source": "Tech Times",
+      "date": "2d ago (Dec 30)"
+    },
+    {
+      "title": "General Models Approach Physical AI, Embodied AI Community Charts Divergent Paths",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQUlowMmp4dlFNZDJMTVhOUEpMTklzWjVmdW52VjBtZENPMGxVVHhiSmtGRllrWFo5RHd1Nnlpd2N4VldCZmRTdFZ1dkZaZzlFTkstckVpNUppS1E2eFFDang0Rmo3OHdmZ1dTYVl0VWFUeDNmUjNJSHNhalp6UmtwUmd6ZkxTcDQzZ1BiaWo0VGxXNVNqc0xRdnVFcFRqOVJTVjZtZW9qUG1MdWRNWWpDMk5VaW9PVHg5ektmV2lTdVdaemMxN1VLNEpvRUdOOGwyY1BGSlN1NXZ6QQ?oc=5",
+      "source": "Gasgoo",
+      "date": "2d ago (Dec 30)"
+    }
+  ],
+  "papers": [
+    {
+      "title": "What Clean Demonstrations Cannot Teach: Identifiability, Variance, and Contact Stability in Source-Only Bimanual Manipulation",
+      "summary": "arXiv:2612.47340v1 Announce Type: new Abstract: Vision-language-action (VLA) flow policies trained solely on clean white-table demonstrations degrade sharply under unseen textures, coupled lighting, 3D clutter, and sh...",
+      "link": "https://arxiv.org/abs/2612.47340",
+      "category": "cs.RO"
+    },
+    {
+      "title": "Topological Root Isolation on Spherical Polygons for Exact Circular, Elliptical, and Oblique Cylinder Reconstruction",
+      "summary": "arXiv:2612.47388v1 Announce Type: new Abstract: Fitting cylindrical surfaces to three-dimensional point sets is a fundamental problem in computational geometry, computer-aided reverse engineering, and solid modeling. ...",
+      "link": "https://arxiv.org/abs/2612.47388",
+      "category": "cs.RO"
+    },
+    {
+      "title": "Pain as a Common Interface Between Failure Models and Robot Policies",
+      "summary": "arXiv:2612.47391v1 Announce Type: new Abstract: The joints of robots fail in many ways: motors overheat, gears wear, cracks grow. Today a robot is prepared for each of these failures separately. For example, a thermal...",
+      "link": "https://arxiv.org/abs/2612.47391",
+      "category": "cs.RO"
+    },
+    {
+      "title": "One Trajectory, Whole-Body Control",
+      "summary": "arXiv:2612.47406v1 Announce Type: new Abstract: AI agents increasingly invoke manipulation skills by specifying end-effector trajectories. How much information must an agent provide to control a humanoid? For the moti...",
+      "link": "https://arxiv.org/abs/2612.47406",
+      "category": "cs.RO"
+    }
+  ],
+  "companies": {
+    "usa": [
+      {
+        "name": "Figure AI",
+        "robot": "Figure 02 / 03",
+        "update": "Figure puts 400 humanoid robots to work loading dishwashers to test fleet learning",
+        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbDR1UThFbU51VWU3Z1g5SjhSbXU3OGw5OUlkZkxPakUwaFV3ZGVqRDdseE5vdWhlZk9nUjdQWWZ6M1plcC1WYjY4a2JETGRDb3p5dHU3RUlFdno1bGJCSUR1RXcxSURtQ2lHUGczU1E3NUxtLXRLRFJBX1I2TGEtNjYweEoyWmFPRFVUYlZZMA?oc=5",
+        "meta": "digitimes · 3d ago (Dec 29)"
+      },
+      {
+        "name": "Tesla",
+        "robot": "Optimus Gen 2/3",
+        "update": "Tesla debuts Optimus V3 in action",
+        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNb2hfQm8zamt4M3UxV2J2S3lHODhLNjFrVTRJTmUzRU5Za3dwanByVURxX0ZOWkJXWE5YN3AtRUlnOVk2bmpacmVlTW9MbHZjT09faUJwZTdRam5JN2o1MDZ6UmpmN0ZmQ3Roengzenl4Q3MtemFYSl8xRV9qVk9YN2dSSFZ1REV2a293bktONTBLcjRaMDJtMQ?oc=5",
+        "meta": "Yahoo Finance · Yesterday"
+      },
+      {
+        "name": "Boston Dynamics",
+        "robot": "Electric Atlas",
+        "update": "Legged humanoid robots must sit or lie down when stopped, new safety guide says",
+        "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOSlJnYVJ6Wl9wQm5ra3k1bXZBeDQ5OFh3UDVOdlZzZ0RETHVHa0cwbHVwV1VMQ0gzM0RlbUdZZUo0S0FUVHVxZ0VZNVpFTTR2SVFXYjdtNG9vQzA3dWNsbVVUMzlmZW1DeUZCSDRIUmdaY2FsVzJRU0twR25ZWkppZjByMTFpckJzdDJ4STc0M1U3ZF9lTl9yN0k2aXRpMktSelN4b0NqRkEzWjdkZFpjRDdxZ21Vc28td3B3VTZtakdCMzJ4RDFlMWRXQkJnZmVC0gHWAUFVX3lxTFBSekd0bW83b1hwWW1RV2p4bzhQazhsdWFaR1RFc0F6RDBfb29rX3NvQU9PeV9vc0VyS3I4R05TaXdIN1pMVXNBOWZnd2VEdmFib3k5X1VjRlladU5jejlWSld2MWw4eFQxLTFQU1lUR0FJNEw3OEFPU1pybDljSjhDQVp5ZDlfdzllVlZ0UXVtdkJhbzNFYmdCYTlIalZ6dXdlWWtsZ3NlM3J5dmNncEVPSWF2cFJ1Tnc4Qk4xNG5paF8wUVJRMWtTelB0V01uMFMxNERyVlE?oc=5",
+        "meta": "The Korea Times · 3d ago (Dec 29)"
+      },
+      {
+        "name": "1X Technologies",
+        "robot": "NEO / EVE",
+        "update": "1X Delivery Update | NEO deliveries began in 2026",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1naUVSdi1MYnU2ZWQ2T050dG9SWGxzMWo5WGRVQXBpZWhObDFCNUJGVHJobi1tY0RjeXhmc1d3SldnNWN5YzB5TVVzczZCdVdqREM2YXB4Ti1LZjQ?oc=5",
+        "meta": "1X | Home Robots · 3d ago (Dec 29)"
+      },
+      {
+        "name": "Agility Robotics",
+        "robot": "Digit",
+        "update": "Tesla's Optimus vs. Agility's Digit: Only 1 Humanoid Robot Has Paying Customers Today",
+        "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNSlUzLW5CYnBmRk1NTEUxX2RlOGxZY0VkQ1o5S25iRmYzdjFOblo2aE5MM2l2MWpuNWhqUkZRd2ppSzJ0TXg5UmRfVm9XUURlTlFlMGh6UlRFcW9XTHFaYVBSUWw1Q0t1RzhLbFFFRlRyakZBeHFzTkpaRmxRN0trbzBHam1COU1IbUlueGZXM29kR2trSTJYRmpoXzdWZzJWNnU4dVBKYWhXQkZwZFZuNWlsVm9yQ2xVb2Jma2htblI0dw?oc=5",
+        "meta": "The Motley Fool · 3d ago (Dec 29)"
+      },
+      {
+        "name": "Skild AI",
+        "robot": "Skild Brain VLA",
+        "update": "Physical AI Funding Year in Review 2026",
+        "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQZFRnbTUtN2M0Y1lJSWlsUWR2Wkg5SWlZamVIRWszWlN2YW9JcUxPSWJKNnRxcGw1aVNMQlFGV040Q1VUaXJvR3pTNWZpVEM3WVFQS1NkckIwa1ZKLVRHeXpCR2RYS3pxSjhRelgtNkJwYk9TcURTZmFpSlhjTFR3WW9oMA?oc=5",
+        "meta": "AI Insider · 2d ago (Dec 30)"
+      }
+    ],
+    "china": [
+      {
+        "name": "Unitree Robotics",
+        "robot": "Unitree G1 / H1",
+        "update": "Video: Unitree humanoid learns ball-in-cup trick in under 24 hours, makes 100 catches",
+        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQWFpXOHk4X2dIT2Y0eGFkdzcyaXJIakxfRHM1TDlMaFRiUWFlNm5NMkQ2V2FEbGpMMGZCVHJodHFrZGZONS1NRGMyMzFKOGhRQ0l2VTc3Z0NQdWZiMEJxckxSVTRta3VLdFBWaTdEdFF6aVE0LVhRcjR3RmVRcDUtemNST18zdTJIcEdDRzZXYVJDV0RrNkE?oc=5",
+        "meta": "Interesting Engineering · Yesterday"
+      },
+      {
+        "name": "AGIBOT (Zhiyuan)",
+        "robot": "Expedition A2 / X1",
+        "update": "Lingyi iTech deepens robotics partnership with AgiBot",
+        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOeVZucW93b3VuQVlpNWt5eVZzdllTc2FyVGgybmxGNGRLR3FILUUzSUk1V3JodHphT0t4a1c1SDJCSURfRWxjQ1ZWXzV3VFN0QlNWODdiS0hLWU5hTDNGeC1VVXczR1l0d1lfNGlScDVJaVM2b2d6T1VwSmFWRzZXYmxsdFlwV3c?oc=5",
+        "meta": "Tech in Asia · 2d ago (Dec 30)"
+      },
+      {
+        "name": "UBTECH",
+        "robot": "Walker S1",
+        "update": "UBTECH's Cumulative Industrial Humanoid Robot Production Surpasses 5,000 Units",
+        "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPa3BHVk5FbDJKSi1wSndONkxIMEdmTlRuTTRXUjZnSXFjN2l4QTA0RElrRmZWS1JhYVAtclFKY3IwUWxESkRfWjk5SThlVGIyeDk3bVlmSm5yM25OUHpjMjNKaXlWSlE1VDcxTVlabFhzNzhBWHdsNzJRdFVXby1YOVBaSUtGVDdXMFpkSjJPdWZjRm10WlZuTU9Ud1NDRGw4a21tOWY3elQ5enBhVjVBeFRLMUVrcnFDZ2lPLWxEdTRUOEdCekY3bHJDc1hjLTRpc1VFSw?oc=5",
+        "meta": "Gasgoo · 3d ago (Dec 29)"
+      },
+      {
+        "name": "Galbot Robotics",
+        "robot": "Galbot G1",
+        "update": "GALBOT Galbot ET1 Takes Best of Innovation in Robotics at CES 2027",
+        "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQVmo3a2NocEVtT3U2SHE0cUJJSS1EYmtGdDM3Q0hsWF9ZSk5XVXplZ2xJVjVqdExTa0YxZmJNeUtQeHN0R015SkQyVndieklvSHlYWU5BZkpBUExpNUs4SzB4c2lZNE1WTF90U2dYVXkzNURjRkJOQkFsV1U0d21NYjdSMC1Idw?oc=5",
+        "meta": "stupidDOPE · 2d ago (Dec 30)"
+      }
+    ],
+    "europe": [],
+    "korea": [
+      {
+        "name": "Robotis",
+        "robot": "DYNAMIXEL-Y Drive",
+        "update": "AI Sapiens #8: Trained in Simulation. Landed in Reality.",
+        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBmTTllVklmUTVDX1VVN2NCSnpLZUZPbWFlYVhGbEkyQ01vTXBvVUUtYlJZeXRkbjZUN0lid29BZFI3MnBSQmxwUi1TVnBxRjczR1M0bTlvT21rc3NO?oc=5",
+        "meta": "YouTube · 3d ago (Dec 29)"
+      }
+    ]
+  }
+}
